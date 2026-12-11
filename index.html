@@ -1,1511 +1,1815 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Primary SEO Meta Tags -->
-    <title>Life Audiology & Speech Therapy Centre | Vatakara | Authorized Hearing Aid Center</title>
-    <meta name="description" content="Leading hearing & speech center in Vatakara near Cee Yam Hospital. Authorized dispenser for Phonak, Oticon, Signia, GN ReSound & Rexton digital hearing aids with live trials.">
-    <meta name="keywords" content="Audiology Vatakara, Speech Therapy Vatakara, Phonak Hearing Aid Vatakara, Oticon Dealer Kerala, Signia Hearing Aid Kozhikode, ReSound M&RIE Vatakara, Rexton Hearing Aid, Speech Delay Therapy Vatakara">
-    <meta name="robots" content="index, follow">
+    <!-- Hyper-Local Primary SEO Meta Tags (Vatakara, Vadakara, Kozhikode & Kannur) -->
+    <title>Life Audiology & Speech Therapy Centre | Vatakara | Now Also at Ceeyam Hospital</title>
+    <meta name="description" content="15+ years of RCI-certified audiology & speech therapy serving Vatakara, Vadakara, Kozhikode (Calicut), and Kannur (Thalassery, Payyannur). Now expanding to 11 branches & available inside Ceeyam Hospital, Vatakara (Mon–Sat). Authorized Phonak, Oticon, Signia, GN ReSound & Rexton center.">
+    <meta name="keywords" content="Audiologist Vatakara, Audiologist Vadakara, Speech Therapy Kozhikode, Hearing Aid Center Kannur, Ceeyam Hospital Vatakara, Phonak Hearing Aid Kerala, Oticon Kozhikode, Signia Kannur, GN ReSound Vatakara, Rexton Hearing Aids, Speech Delay Therapy Thalassery Payyannur">
+    <meta name="author" content="Life Audiology & Speech Therapy Centre">
+    <meta name="geo.region" content="IN-KL">
+    <meta name="geo.placename" content="Vatakara, Kozhikode, Kannur, Kerala">
+    <meta name="geo.position" content="11.6086;75.5921">
+    <meta name="ICBM" content="11.6086, 75.5921">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
     <link rel="canonical" href="https://lifeaudiologyvatakara.in/">
 
     <!-- Open Graph / WhatsApp / Social Preview Tags -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_IN">
     <meta property="og:url" content="https://lifeaudiologyvatakara.in/">
-    <meta property="og:title" content="Life Audiology & Speech Therapy Centre | Vatakara">
-    <meta property="og:description" content="Authorized dispenser of Phonak, Oticon, Signia, ReSound & Rexton digital hearing aids. Computerized hearing testing & child speech therapy in Vatakara.">
+    <meta property="og:site_name" content="Life Audiology & Speech Therapy Centre">
+    <meta property="og:title" content="Life Audiology & Speech Therapy Centre | 15+ Years • Now at Ceeyam Hospital, Vatakara">
+    <meta property="og:description" content="15+ years of clinical excellence in hearing diagnostics, digital hearing aid trials & speech rehabilitation across Vatakara, Kozhikode & Kannur.">
     <meta property="og:image" content="https://lifeaudiologyvatakara.in/logo.png">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Life Audiology & Speech Therapy Centre Vatakara">
-    <meta name="twitter:description" content="Computerized hearing tests, pediatric speech therapy, and authorized digital hearing aid trials in Vatakara.">
+    <meta name="twitter:title" content="Life Audiology & Speech Therapy Centre | Vatakara • Kozhikode • Kannur">
+    <meta name="twitter:description" content="Computerized hearing evaluations, pediatric speech therapy & authorized hearing aid trials—now also inside Ceeyam Hospital, Vatakara.">
     <meta name="twitter:image" content="https://lifeaudiologyvatakara.in/logo.png">
 
     <link rel="icon" type="image/png" href="favicon.png">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <!-- Google Typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Baloo+Chettan+2:wght@600;700;800&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Baloo+Chettan+2:wght@600;700;800&family=Outfit:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 
     <meta name="google-site-verification" content="TNwDsCpj-ceJZMFH5-8pXSEoVfyGPrb0R7BiZpZ_d8Y" />
 
-    <!-- Google Local Medical Clinic Schema Structured Data (JSON-LD) -->
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                        malayalam: ['Baloo Chettan 2', 'cursive'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#030B14',
+                            900: '#061829',
+                            850: '#0A2540',
+                            800: '#0F345B',
+                        },
+                        teal: {
+                            400: '#00E5C3',
+                            500: '#00B89C',
+                        },
+                        ocean: {
+                            500: '#0284C7',
+                            600: '#0077B6',
+                            700: '#005F92',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Three.js & OrbitControls for Interactive 360° 3D Sculpted RIC Hearing Aid Lab -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+
+    <!-- Comprehensive JSON-LD MedicalClinic Local SEO Schema (Vatakara, Kozhikode & Kannur) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
+      "@id": "https://lifeaudiologyvatakara.in/#clinic",
       "name": "Life Audiology & Speech Therapy Centre",
+      "alternateName": ["Life Audiology Vatakara", "Life Audiology Vadakara", "Life Audiology Ceeyam Hospital"],
+      "description": "15+ years of RCI-certified audiology diagnostics, speech therapy, and authorized digital hearing aid dispensing across 11 branches serving Vatakara, Kozhikode, and Kannur. Operating at Main Center Opp. Cee Yam Hospital and Inside Ceeyam Hospital, Vatakara.",
       "image": "https://lifeaudiologyvatakara.in/logo.png",
       "telephone": "+918921015858",
       "email": "lifeaudiologycenter@gmail.com",
       "url": "https://lifeaudiologyvatakara.in/",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Opp. Near Cee Yam Hospital",
+        "streetAddress": "Opp. Cee Yam Hospital & Inside Ceeyam Hospital, Vatakara",
         "addressLocality": "Vatakara",
         "addressRegion": "Kerala",
         "postalCode": "673101",
         "addressCountry": "IN"
       },
+      "department": [
+        {
+          "@type": "MedicalClinic",
+          "name": "Life Audiology & Speech Therapy Centre — Main Clinic Vatakara",
+          "telephone": "+918921015858",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Opp. Cee Yam Hospital",
+            "addressLocality": "Vatakara",
+            "addressRegion": "Kerala",
+            "postalCode": "673101",
+            "addressCountry": "IN"
+          }
+        },
+        {
+          "@type": "MedicalClinic",
+          "name": "Life Audiology & Speech Therapy Desk — Inside Ceeyam Hospital",
+          "telephone": "+918921015858",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Inside Ceeyam Hospital",
+            "addressLocality": "Vatakara",
+            "addressRegion": "Kerala",
+            "postalCode": "673101",
+            "addressCountry": "IN"
+          }
+        }
+      ],
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "11.6086",
-        "longitude": "75.5921"
+        "latitude": 11.6086,
+        "longitude": 75.5921
       },
+      "areaServed": [
+        { "@type": "City", "name": "Vatakara" },
+        { "@type": "City", "name": "Vadakara" },
+        { "@type": "City", "name": "Kozhikode" },
+        { "@type": "City", "name": "Calicut" },
+        { "@type": "City", "name": "Kannur" },
+        { "@type": "City", "name": "Thalassery" },
+        { "@type": "City", "name": "Payyannur" },
+        { "@type": "City", "name": "Koyilandy" }
+      ],
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"
-        ],
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
         "opens": "09:30",
         "closes": "18:00"
       },
-      "medicalSpecialty": [
-        "Audiology",
-        "SpeechTherapy"
-      ],
-      "brand": [
-        "Phonak", "Oticon", "Signia", "GN ReSound", "Rexton"
-      ],
+      "medicalSpecialty": ["Audiology", "SpeechTherapy"],
+      "brand": ["Phonak", "Oticon", "Signia", "GN ReSound", "Rexton"],
       "priceRange": "$$"
     }
     </script>
 
     <style>
-        :root {
-            --primary: #0A2540;
-            --primary-dark: #061829;
-            --accent: #00D4B2;
-            --accent-glow: rgba(0, 212, 178, 0.4);
-            --secondary: #0077B6;
-            --bg-glass: rgba(255, 255, 255, 0.88);
-            --border-glass: rgba(255, 255, 255, 0.45);
-            --text-dark: #1E293B;
-            --text-muted: #64748B;
-            --surface: #FFFFFF;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
-
         body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            background: #F8FAFC;
-            color: var(--text-dark);
+            background-color: #F8FAFC;
+            color: #0F172A;
             overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
         }
 
-        /* --- TICKER ANNOUNCEMENT --- */
-        .top-announcement-bar {
-            background: linear-gradient(90deg, #0A2540, #0077B6);
-            color: #ffffff;
-            padding: 10px 0;
-            font-size: 0.85rem;
-            overflow: hidden;
-            width: 100%;
-        }
-
-        .ticker-wrap {
-            width: 100%;
-            overflow: hidden;
-            white-space: nowrap;
-        }
-
-        .ticker {
-            display: inline-block;
-            animation: tickerSlide 22s linear infinite;
-        }
-
-        .ticker-item {
-            margin-right: 45px;
-            font-weight: 500;
-        }
-
-        @keyframes tickerSlide {
-            0% { transform: translateX(100%); }
-            100% { transform: translateX(-100%); }
-        }
-
-        /* --- NAVIGATION --- */
-        nav {
-            position: sticky;
+        /* Top Scroll Progress Indicator */
+        #scrollProgressBar {
+            position: fixed;
             top: 0;
-            z-index: 1000;
-            background: var(--bg-glass);
+            left: 0;
+            height: 3px;
+            width: 0%;
+            background: linear-gradient(90deg, #00E5C3 0%, #0284C7 55%, #38BDF8 100%);
+            z-index: 9999;
+            transition: width 0.08s ease-out;
+            box-shadow: 0 0 12px rgba(0, 229, 195, 0.75);
+        }
+
+        /* Continuous Marquee Ticker */
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            animation: marqueeScroll 34s linear infinite;
+        }
+        .marquee-track:hover {
+            animation-play-state: paused;
+        }
+        @keyframes marqueeScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Glassmorphic Sticky Navbar */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        /* Apollo-Inspired Directional Gradient Scrim */
+        .apollo-video-scrim {
+            background: linear-gradient(
+                180deg,
+                rgba(3, 11, 20, 0.92) 0%,
+                rgba(10, 37, 64, 0.84) 52%,
+                rgba(3, 11, 20, 0.96) 100%
+            );
+        }
+        @media (min-width: 768px) {
+            .apollo-video-scrim {
+                background: linear-gradient(
+                    108deg,
+                    rgba(3, 11, 20, 0.95) 0%,
+                    rgba(10, 37, 64, 0.82) 48%,
+                    rgba(0, 119, 182, 0.32) 100%
+                );
+            }
+        }
+
+        /* Frosted Narrative Card in Hero */
+        .apollo-hero-panel {
+            background: rgba(6, 24, 41, 0.65);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
-            border-bottom: 1px solid var(--border-glass);
-            padding: 12px 6%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            box-shadow: 0 28px 70px rgba(3, 11, 20, 0.58);
         }
 
-        .nav-logo {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-            max-width: 80%;
+        .hero-text-shadow {
+            text-shadow: 0 2px 16px rgba(0, 0, 0, 0.65);
         }
 
-        .nav-logo-img {
-            height: 38px;
-            width: auto;
-            object-fit: contain;
-            transition: height 0.2s ease;
+        /* Staggered Cubic-Bezier Entrance Animations (Never Leaves Elements Hidden) */
+        @keyframes smoothEntrance {
+            0% {
+                opacity: 0;
+                transform: translateY(22px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .enter-1 { animation: smoothEntrance 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+        .enter-2 { animation: smoothEntrance 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both; }
+        .enter-3 { animation: smoothEntrance 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.24s both; }
+        .enter-4 { animation: smoothEntrance 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.36s both; }
+
+        /* Smooth Interactive Card & Button Transitions */
+        .smooth-card {
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+        }
+        .smooth-card:hover {
+            transform: translateY(-6px);
         }
 
-        .logo-text {
-            font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
-            font-weight: 800;
-            color: var(--primary);
-            font-size: clamp(0.9rem, 2.8vw, 1.15rem);
-            line-height: 1.15;
-            letter-spacing: -0.2px;
-            text-transform: uppercase;
+        .magnetic-btn {
+            transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease, box-shadow 0.3s ease;
+            will-change: transform;
         }
 
-        .logo-text span {
-            color: var(--secondary);
-            font-weight: 600;
-            font-size: clamp(0.68rem, 2.2vw, 0.84rem);
-            letter-spacing: 0.8px;
-            display: block;
+        /* 2D+SVG Automated Legacy & Ceeyam Hospital Motion Keyframes */
+        @keyframes sonarRipple {
+            0% { transform: scale(0.8); opacity: 0.9; }
+            100% { transform: scale(2.1); opacity: 0; }
+        }
+        .sonar-ring {
+            animation: sonarRipple 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+        }
+        .sonar-ring-delay {
+            animation: sonarRipple 2.6s cubic-bezier(0.16, 1, 0.3, 1) 1.3s infinite;
         }
 
-        .nav-links {
-            display: flex;
-            gap: 24px;
-            align-items: center;
+        @keyframes pathStream {
+            to { stroke-dashoffset: -32; }
+        }
+        .animate-path-stream {
+            stroke-dasharray: 8 8;
+            animation: pathStream 1.2s linear infinite;
         }
 
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-dark);
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: color 0.2s;
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-7px); }
+        }
+        .animate-float-slow {
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+        .animate-float-delayed {
+            animation: floatSlow 4.4s ease-in-out 1.1s infinite;
         }
 
-        .nav-links a:hover {
-            color: var(--secondary);
+        @keyframes legacyGlowPulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(0, 229, 195, 0.35); }
+            50% { box-shadow: 0 0 28px 4px rgba(0, 229, 195, 0.25); }
+        }
+        .legacy-glow-badge {
+            animation: legacyGlowPulse 3s ease-in-out infinite;
         }
 
-        .btn-nav {
-            background: var(--primary);
-            color: #ffffff !important;
-            padding: 10px 22px;
-            border-radius: 50px;
-            box-shadow: 0 4px 14px rgba(10, 37, 64, 0.2);
-            transition: all 0.3s ease !important;
+        /* Blueprint Grid Pattern for 3D Acoustic Lab */
+        .blueprint-bg {
+            background-color: #04101D;
+            background-image: 
+                radial-gradient(circle at 50% 45%, rgba(0, 119, 182, 0.18) 0%, transparent 65%),
+                linear-gradient(to right, rgba(0, 229, 195, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(0, 229, 195, 0.05) 1px, transparent 1px);
+            background-size: 100% 100%, 38px 38px, 38px 38px;
         }
 
-        .btn-nav:hover {
-            transform: translateY(-2px);
-            background: var(--secondary);
+        /* Twinkling Star in Christmas Snow Globe */
+        @keyframes starTwinkle {
+            0%, 100% { opacity: 0.65; transform: scale(0.92); }
+            50% { opacity: 1; transform: scale(1.15); }
         }
-
-        .menu-toggle {
-            display: none;
-            font-size: 1.4rem;
-            color: var(--primary);
-            cursor: pointer;
-        }
-
-        /* --- HERO SLIDER ENGINE --- */
-        .slider-container {
-            position: relative;
-            width: 100%;
-            height: 85vh;
-            min-height: 520px;
-            overflow: hidden;
-            background: #0B132B;
-        }
-
-        .slide {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity 0.8s ease-in-out, visibility 0.8s ease-in-out;
-            background-size: cover;
-            background-position: center;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            z-index: 1;
-        }
-
-        .slide.active {
-            opacity: 1;
-            visibility: visible;
-            z-index: 2;
-        }
-
-        .slide-overlay {
-            width: 100%;
-            max-width: 950px;
-            padding: 0 20px;
-            text-align: center;
-            color: #ffffff;
-            z-index: 3;
-            box-sizing: border-box;
-        }
-
-        .hero-title-responsive {
-            font-size: clamp(1.8rem, 4.2vw, 3.4rem);
-            font-weight: 800;
-            margin-bottom: 14px;
-            line-height: 1.2;
-            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
-            word-wrap: break-word;
-        }
-
-        .hero-desc-responsive {
-            font-size: clamp(0.95rem, 2vw, 1.15rem);
-            max-width: 680px;
-            margin: 0 auto;
-            line-height: 1.6;
-            text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
-        }
-
-        .hero-btns-row {
-            display: flex;
-            gap: 16px;
-            justify-content: center;
-            align-items: center;
-            margin-top: 25px;
-            flex-wrap: wrap;
-        }
-
-        .btn-outline-glow {
-            background: rgba(255, 255, 255, 0.25);
-            backdrop-filter: blur(10px);
-            border: 2px solid rgba(255, 255, 255, 0.85);
-            color: #ffffff;
-            font-weight: 800;
-            padding: 13px 28px;
-            border-radius: 50px;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
-        }
-
-        .btn-outline-glow:hover {
-            background: #ffffff;
-            color: var(--primary);
-            transform: translateY(-2px);
-        }
-
-        .btn-primary-glow {
-            background: linear-gradient(135deg, #00D4B2 0%, #0077B6 100%);
-            color: var(--primary);
-            font-weight: 800;
-            padding: 14px 30px;
-            border-radius: 50px;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            box-shadow: 0 10px 25px rgba(0, 212, 178, 0.4);
-            transition: all 0.3s ease;
-            cursor: pointer;
-            border: none;
-        }
-
-        .btn-primary-glow:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 14px 30px rgba(0, 212, 178, 0.6);
-        }
-
-        /* --- STATS STRIP --- */
-        .stats-strip {
-            background: var(--primary);
-            color: #ffffff;
-            padding: 40px 6%;
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
-            text-align: center;
-        }
-
-        .stat-box h3 {
-            font-size: 2.4rem;
-            font-weight: 800;
-            color: var(--accent);
-            margin-bottom: 4px;
-        }
-
-        .stat-box p {
-            font-size: 0.9rem;
-            color: #CBD5E1;
-            font-weight: 500;
-        }
-
-        /* --- SECTION BASE STYLING --- */
-        .section-wrap {
-            padding: 90px 6%;
-            max-width: 1300px;
-            margin: 0 auto;
-        }
-
-        .section-header {
-            text-align: center;
-            max-width: 700px;
-            margin: 0 auto 55px auto;
-        }
-
-        .section-tag {
-            color: var(--secondary);
-            font-weight: 800;
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            margin-bottom: 8px;
-            display: block;
-        }
-
-        .section-heading {
-            font-size: clamp(2rem, 3.5vw, 2.6rem);
-            color: var(--primary);
-            font-weight: 800;
-            line-height: 1.25;
-        }
-
-        /* --- 3D INTERACTIVE DEVICE LAB --- */
-        .cinematic-3d-section {
-            background: radial-gradient(circle at center, #0B243B 0%, #051424 70%, #020A12 100%);
-            color: #ffffff;
-            padding: 100px 6%;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .exploded-lab-grid {
-            max-width: 1300px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 1.2fr;
-            align-items: center;
-            gap: 50px;
-        }
-
-        .lab-interactive-stage {
-            position: relative;
-            width: 100%;
-            height: 480px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            perspective: 1200px;
-            cursor: pointer;
-        }
-
-        .exploded-device-wrap {
-            position: relative;
-            width: 320px;
-            height: 380px;
-            transform-style: preserve-3d;
-            transition: transform 0.15s ease-out;
-        }
-
-        .device-float-carrier {
-            width: 100%;
-            height: 100%;
-            transform-style: preserve-3d;
-            animation: deviceLevitate 5s ease-in-out infinite alternate;
-        }
-
-        @keyframes deviceLevitate {
-            0% { transform: translateY(0px) rotateZ(0deg); }
-            100% { transform: translateY(-16px) rotateZ(1.5deg); }
-        }
-
-        .part-titanium-shell,
-        .part-ai-processor,
-        .part-acoustic-tube,
-        .part-silicone-dome,
-        .part-microphones {
-            transition: transform 0.85s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.5s;
+        .twinkle-star {
             transform-origin: center;
-        }
-
-        .exploded-device-wrap.exploded .part-titanium-shell {
-            transform: translateX(45px) translateY(-32px) translateZ(40px) rotate(8deg);
-        }
-        .exploded-device-wrap.exploded .part-ai-processor {
-            transform: translateX(-40px) translateY(12px) translateZ(80px) scale(1.15);
-            filter: drop-shadow(0 0 15px #00D4B2);
-        }
-        .exploded-device-wrap.exploded .part-acoustic-tube {
-            transform: translateY(-50px) translateX(-35px) translateZ(30px) rotate(-10deg);
-        }
-        .exploded-device-wrap.exploded .part-silicone-dome {
-            transform: translateX(-80px) translateY(55px) translateZ(60px);
-            filter: drop-shadow(0 0 12px rgba(255,255,255,0.6));
-        }
-        .exploded-device-wrap.exploded .part-microphones {
-            transform: translateY(-42px) translateX(25px);
-        }
-
-        .telemetry-badge {
-            position: absolute;
-            background: rgba(10, 37, 64, 0.88);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(0, 212, 178, 0.5);
-            padding: 8px 14px;
-            border-radius: 12px;
-            font-size: 0.8rem;
-            color: #ffffff;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            opacity: 0;
-            transform: scale(0.7);
-            transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            pointer-events: none;
-        }
-
-        .exploded-device-wrap.exploded .telemetry-badge {
-            opacity: 1;
-            transform: scale(1);
-        }
-
-        .tb-1 { top: 12%; right: -10%; }
-        .tb-2 { top: 48%; left: -18%; border-color: #00D4B2; }
-        .tb-3 { bottom: 10%; left: -15%; }
-
-        .lab-hint {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(0, 212, 178, 0.12);
-            color: var(--accent);
-            padding: 6px 16px;
-            border-radius: 20px;
-            font-size: 0.82rem;
-            font-weight: 700;
-            margin-top: 15px;
-            border: 1px dashed var(--accent);
-        }
-
-        /* --- BENTO GRID SERVICES --- */
-        .bento-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 25px;
-        }
-
-        .bento-card {
-            background: #ffffff;
-            border-radius: 24px;
-            padding: 35px 30px;
-            border: 1.5px solid #F1F5F9;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
-            transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .bento-card:hover {
-            transform: translateY(-8px);
-            border-color: rgba(0, 212, 178, 0.5);
-            box-shadow: 0 20px 40px rgba(0, 119, 182, 0.1);
-        }
-
-        .bento-icon-circle {
-            width: 60px;
-            height: 60px;
-            border-radius: 18px;
-            background: #EDF9FB;
-            color: var(--secondary);
-            font-size: 1.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 24px;
-            transition: 0.3s;
-        }
-
-        .bento-card:hover .bento-icon-circle {
-            background: var(--secondary);
-            color: #ffffff;
-            transform: scale(1.1) rotate(5deg);
-        }
-
-        .bento-card h3 {
-            font-size: 1.35rem;
-            color: var(--primary);
-            font-weight: 700;
-            margin-bottom: 12px;
-        }
-
-        .bento-card p {
-            font-size: 0.92rem;
-            color: var(--text-muted);
-            line-height: 1.65;
-            margin-bottom: 20px;
-        }
-
-        .bento-link {
-            text-decoration: none;
-            color: var(--secondary);
-            font-weight: 700;
-            font-size: 0.9rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        /* --- HOMEPAGE AUTHORIZED BRANDS SHOWCASE --- */
-        .home-brand-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 22px;
-            margin-top: 15px;
-        }
-
-        .home-brand-card {
-            background: #ffffff;
-            border-radius: 20px;
-            padding: 24px 20px;
-            border: 1.5px solid #F1F5F9;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.03);
-            transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            position: relative;
-        }
-
-        .home-brand-card:hover {
-            transform: translateY(-8px);
-            border-color: rgba(0, 212, 178, 0.5);
-            box-shadow: 0 18px 35px rgba(0, 119, 182, 0.12);
-        }
-
-        .home-brand-thumb {
-            width: 100%;
-            height: 140px;
-            border-radius: 14px;
-            overflow: hidden;
-            background: #F8FAFC;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 15px;
-            border: 1px solid #E2E8F0;
-        }
-
-        .home-brand-thumb img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            padding: 10px;
-            transition: transform 0.4s ease;
-        }
-
-        .home-brand-card:hover .home-brand-thumb img {
-            transform: scale(1.08);
-        }
-
-        .home-brand-badge {
-            font-size: 0.72rem;
-            font-weight: 700;
-            color: var(--secondary);
-            background: #EDF9FB;
-            padding: 3px 10px;
-            border-radius: 16px;
-            display: inline-block;
-            margin-bottom: 8px;
-            width: fit-content;
-        }
-
-        .home-brand-card h4 {
-            font-size: 1.15rem;
-            color: var(--primary);
-            font-weight: 800;
-            margin-bottom: 6px;
-        }
-
-        .home-brand-card p {
-            font-size: 0.84rem;
-            color: var(--text-muted);
-            line-height: 1.5;
-            margin-bottom: 15px;
-        }
-
-        .home-brand-link {
-            text-decoration: none;
-            color: var(--secondary);
-            font-weight: 700;
-            font-size: 0.85rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            transition: gap 0.2s;
-        }
-
-        .home-brand-card:hover .home-brand-link {
-            gap: 10px;
-            color: var(--accent);
-        }
-
-        /* --- SELF ASSESSMENT QUIZ HUB --- */
-        .quiz-container {
-            background: linear-gradient(135deg, #0A2540, #0E3E66);
-            border-radius: 30px;
-            padding: clamp(35px, 6vw, 60px);
-            color: #ffffff;
-            display: grid;
-            grid-template-columns: 1fr 1.2fr;
-            gap: 40px;
-            align-items: center;
-            box-shadow: 0 25px 60px rgba(10, 37, 64, 0.25);
-        }
-
-        .quiz-form {
-            background: rgba(255, 255, 255, 0.06);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            border-radius: 20px;
-            padding: 28px;
-        }
-
-        .quiz-option {
-            background: rgba(255, 255, 255, 0.08);
-            border: 1.5px solid rgba(255, 255, 255, 0.18);
-            padding: 14px 18px;
-            border-radius: 14px;
-            margin-bottom: 12px;
-            cursor: pointer;
-            transition: all 0.25s ease;
-            display: flex;
-            align-items: flex-start;
-            gap: 12px;
-        }
-
-        .quiz-option i {
-            color: rgba(255, 255, 255, 0.4);
-            font-size: 1.2rem;
-            margin-top: 2px;
-            transition: color 0.2s, transform 0.2s;
-        }
-
-        .quiz-option-text {
-            display: flex;
-            flex-direction: column;
-            gap: 2px;
-        }
-
-        .en-txt {
-            font-size: 0.95rem;
-            font-weight: 600;
-            color: #ffffff;
-        }
-
-        .ml-txt {
-            font-family: 'Baloo Chettan 2', cursive;
-            font-size: 0.86rem;
-            color: #94A3B8;
-            font-weight: 600;
-        }
-
-        .quiz-option:hover {
-            background: rgba(0, 212, 178, 0.15);
-            border-color: rgba(0, 212, 178, 0.5);
-        }
-
-        .quiz-option.active {
-            background: linear-gradient(135deg, rgba(0, 212, 178, 0.25), rgba(0, 119, 182, 0.35));
-            border-color: var(--accent);
-            box-shadow: 0 4px 15px rgba(0, 212, 178, 0.25);
-        }
-
-        .quiz-option.active i {
-            color: var(--accent);
-            transform: scale(1.15);
-        }
-
-        .quiz-option.active .ml-txt {
-            color: var(--accent);
-        }
-
-        .match-result-card {
-            display: none;
-            background: rgba(0, 212, 178, 0.12);
-            border: 1.5px dashed var(--accent);
-            border-radius: 14px;
-            padding: 14px 18px;
-            margin: 15px 0 10px 0;
-            animation: fadeInMatch 0.4s ease forwards;
-        }
-
-        .match-header {
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: var(--accent);
-            font-weight: 800;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            margin-bottom: 4px;
-        }
-
-        .match-title {
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: #ffffff;
-        }
-
-        .match-malayalam {
-            font-family: 'Baloo Chettan 2', cursive;
-            font-size: 0.85rem;
-            color: #E2E8F0;
-        }
-
-        @keyframes fadeInMatch {
-            from { opacity: 0; transform: translateY(8px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .quiz-validation-alert {
-            display: none;
-            background: rgba(239, 68, 68, 0.2);
-            border: 1px solid #EF4444;
-            color: #FCA5A5;
-            font-size: 0.85rem;
-            font-weight: 600;
-            padding: 10px 14px;
-            border-radius: 10px;
-            margin-top: 10px;
-            text-align: center;
-        }
-
-        /* --- BORDERLESS SMART REDIRECTION FOOTER --- */
-        footer {
-            background: var(--primary-dark);
-            color: #ffffff;
-            padding: 85px 6% 30px;
-            border-top: 1px solid rgba(0, 212, 178, 0.2);
-        }
-
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 2fr 1fr 1.6fr;
-            gap: 45px;
-            margin-bottom: 50px;
-        }
-
-        .footer-col h4 {
-            font-size: 1.18rem;
-            margin-bottom: 22px;
-            color: var(--accent);
-        }
-
-        .footer-col p {
-            color: #94A3B8;
-            font-size: 0.95rem;
-            line-height: 1.75;
-        }
-
-        .clean-contact-links {
-            margin-top: 15px;
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-        }
-
-        .clean-contact-item {
-            display: inline-flex;
-            align-items: center;
-            gap: 12px;
-            color: #E2E8F0;
-            text-decoration: none;
-            font-size: 0.98rem;
-            font-weight: 600;
-            transition: all 0.25s ease;
-            width: fit-content;
-        }
-
-        .clean-contact-item i {
-            color: var(--accent);
-            font-size: 1.15rem;
-            transition: transform 0.25s, color 0.25s;
-        }
-
-        .clean-contact-item:hover {
-            color: var(--accent);
-            transform: translateX(5px);
-        }
-
-        .clean-contact-item:hover i {
-            color: #ffffff;
-            transform: scale(1.2);
-        }
-
-        .social-connector-row {
-            display: flex;
-            gap: 14px;
-            margin-top: 22px;
-        }
-
-        .social-btn {
-            width: 44px;
-            height: 44px;
-            border-radius: 50%;
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #ffffff;
-            text-decoration: none;
-            font-size: 1.25rem;
-            transition: all 0.3s ease;
-        }
-
-        .social-btn.wa:hover {
-            background: #25D366;
-            color: #ffffff;
-            border-color: #25D366;
-            transform: translateY(-4px);
-            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
-        }
-
-        .social-btn.insta:hover {
-            background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%,#d6249f 60%,#285AEB 90%);
-            color: #ffffff;
-            border-color: transparent;
-            transform: translateY(-4px);
-            box-shadow: 0 6px 20px rgba(214, 36, 159, 0.4);
-        }
-
-        .footer-links {
-            list-style: none;
-        }
-
-        .footer-links li {
-            margin-bottom: 12px;
-        }
-
-        .footer-links a {
-            color: #CBD5E1;
-            text-decoration: none;
-            transition: color 0.2s, padding-left 0.2s;
-            display: inline-block;
-        }
-
-        .footer-links a:hover {
-            color: var(--accent);
-            padding-left: 6px;
-        }
-
-        /* Floating WhatsApp */
-        .wa-float {
-            position: fixed;
-            bottom: 25px;
-            right: 25px;
-            background: #25D366;
-            color: #fff;
-            width: 58px;
-            height: 58px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.9rem;
-            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
-            z-index: 9990;
-            text-decoration: none;
-            transition: transform 0.3s;
-        }
-
-        .wa-float:hover {
-            transform: scale(1.12);
-        }
-
-        /* Responsive Breakpoints & Mobile Optimization */
-        @media (max-width: 992px) {
-            nav {
-                padding: 10px 4% !important;
-            }
-
-            .nav-logo {
-                gap: 8px !important;
-            }
-
-            .nav-logo-img {
-                height: 30px !important;
-            }
-
-            .logo-text {
-                font-size: 0.88rem !important;
-                letter-spacing: -0.1px !important;
-            }
-
-            .logo-text span {
-                font-size: 0.64rem !important;
-                letter-spacing: 0.6px !important;
-            }
-
-            .exploded-lab-grid, .quiz-container { grid-template-columns: 1fr; text-align: center; }
-            .bento-grid, .home-brand-grid { grid-template-columns: 1fr; }
-            .stats-strip { grid-template-columns: repeat(2, 1fr); }
-            .footer-grid { grid-template-columns: 1fr; }
-            .nav-links { display: none; }
-            .menu-toggle { display: block; }
-
-            .slider-container {
-                height: 65vh !important;
-                min-height: 420px !important;
-            }
-
-            .hero-title-responsive {
-                font-size: clamp(1.4rem, 4.5vw, 1.9rem) !important;
-                line-height: 1.2 !important;
-                margin-bottom: 8px !important;
-            }
-
-            .hero-desc-responsive {
-                font-size: 0.85rem !important;
-                line-height: 1.45 !important;
-                padding: 0 10px !important;
-            }
-
-            .hero-btns-row {
-                margin-top: 14px !important;
-                gap: 10px !important;
-            }
-
-            .hero-btns-row .btn-outline-glow,
-            .hero-btns-row .btn-primary-glow {
-                padding: 8px 18px !important;
-                font-size: 0.82rem !important;
-            }
+            animation: starTwinkle 2s ease-in-out infinite;
         }
     </style>
 </head>
-<body>
+<body class="selection:bg-teal-400/25 selection:text-navy-900">
 
-<!-- TICKER BAR (CONTINUOUS ROLLING TEXT) -->
-<div class="top-announcement-bar">
-    <div class="ticker-wrap">
-        <div class="ticker">
-            <span class="ticker-item">📢 Authorized Dispenser: Phonak • Oticon • Signia • ReSound • Rexton</span>
-            <span class="ticker-item">📍 Opp. Near Cee Yam Hospital, Vatakara</span>
-            <span class="ticker-item">📞 Book Free Device Trial: +91 8921015858</span>
-            <span class="ticker-item">🌟 Comprehensive Pediatric & Adult Speech Rehabilitation</span>
-        </div>
-    </div>
-</div>
+    <!-- Top Scroll-Progress Indicator Bar -->
+    <div id="scrollProgressBar"></div>
 
-<!-- NAVIGATION -->
-<nav>
-    <a href="/" class="nav-logo">
-        <img src="logo.png" alt="Logo" class="nav-logo-img" onerror="this.onerror=null; this.src='assets/images/logo.png';">
-        <div class="logo-text">
-            Life Audiology &amp;
-            <span>Speech Therapy</span>
-        </div>
-    </a>
-
-    <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i></div>
-
-    <div class="nav-links" id="nav-list">
-        <a href="/">Home</a>
-        <a href="/services">Clinical Services</a>
-        <a href="/#brands-overview">Hearing Aid Brands</a>
-        <a href="/#cinematic-lab">3D Device Lab</a>
-        <a href="/#assessment">Self-Test</a>
-        <a href="/about">About Specialist</a>
-        <a href="/contact">Contact</a>
-        <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20an%20appointment." class="btn-nav" target="_blank">
-            <i class="fas fa-calendar-check"></i> Book Consultation
-        </a>
-    </div>
-</nav>
-
-<!-- HERO CAROUSEL -->
-<div class="slider-container" id="heroSlider">
-    <!-- SLIDE 1: AUDIOLOGY CARE -->
-    <div class="slide active" style="background-image: linear-gradient(rgba(10,37,64,0.72),rgba(10,37,64,0.72)), url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=1500');">
-        <div class="slide-overlay">
-            <h1 class="hero-title-responsive">Precision Diagnostic Hearing Care</h1>
-            <p class="hero-desc-responsive">Comprehensive computerized evaluations from newborn screenings to adult speech audiometry in Vatakara.</p>
-            <div class="hero-btns-row">
-                <a href="/services" class="btn-outline-glow">Our Services</a>
-                <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20an%20audiology%20test." class="btn-primary-glow" target="_blank">
-                    <i class="fab fa-whatsapp"></i> Book Now
-                </a>
+    <!-- ===================================================================== -->
+    <!-- 1. CONTINUOUS MARQUEE ANNOUNCEMENT BAR                                -->
+    <!-- ===================================================================== -->
+    <div class="bg-navy-950 text-slate-200 text-xs border-b border-white/10 overflow-hidden py-2">
+        <div class="marquee-track flex items-center font-medium">
+            <div class="flex items-center gap-10 pr-10">
+                <span>🎄 <strong class="text-amber-300">Merry Christmas 2026 &amp; Happy New Year</strong> from Life Audiology Vatakara!</span>
+                <span>🏥 <strong class="text-teal-400">15+ Years of Hearing &amp; Speech Care</strong> — Now Also Available Inside <strong class="text-white">Ceeyam Hospital, Vatakara</strong> (Mon–Sat)</span>
+                <span>🌟 <strong class="text-sky-300">11th Center Branch Milestone</strong> • Serving Vatakara, Kozhikode &amp; Kannur</span>
+                <span>🦻 Authorized Dispenser: <strong class="text-white">Phonak • Oticon • Signia • GN ReSound • Rexton</strong></span>
+                <span>📞 Official Clinic Helpline: <a href="tel:+918921015858" class="text-teal-400 font-bold underline">+91 89210 15858</a></span>
+            </div>
+            <!-- Duplicate track for seamless infinite marquee -->
+            <div class="flex items-center gap-10 pr-10" aria-hidden="true">
+                <span>🎄 <strong class="text-amber-300">Merry Christmas 2026 &amp; Happy New Year</strong> from Life Audiology Vatakara!</span>
+                <span>🏥 <strong class="text-teal-400">15+ Years of Hearing &amp; Speech Care</strong> — Now Also Available Inside <strong class="text-white">Ceeyam Hospital, Vatakara</strong> (Mon–Sat)</span>
+                <span>🌟 <strong class="text-sky-300">11th Center Branch Milestone</strong> • Serving Vatakara, Kozhikode &amp; Kannur</span>
+                <span>🦻 Authorized Dispenser: <strong class="text-white">Phonak • Oticon • Signia • GN ReSound • Rexton</strong></span>
+                <span>📞 Official Clinic Helpline: <a href="tel:+918921015858" class="text-teal-400 font-bold underline">+91 89210 15858</a></span>
             </div>
         </div>
     </div>
 
-    <!-- SLIDE 2: SPEECH THERAPY -->
-    <div class="slide" style="background-image: linear-gradient(rgba(10,37,64,0.72),rgba(10,37,64,0.72)), url('https://images.unsplash.com/photo-1581056771107-24ca5f033842?auto=format&fit=crop&q=80&w=1500');">
-        <div class="slide-overlay">
-            <h1 class="hero-title-responsive">Find Confidence in Every Word</h1>
-            <p class="hero-desc-responsive">Evidence-based speech therapy for pediatric speech delay, stuttering, and adult voice rehabilitation.</p>
-            <div class="hero-btns-row">
-                <a href="/services" class="btn-outline-glow">Our Services</a>
-                <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20a%20speech%20therapy%20session." class="btn-primary-glow" target="_blank">
-                    <i class="fab fa-whatsapp"></i> Book Now
-                </a>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- STATS STRIP -->
-<div class="stats-strip">
-    <div class="stat-box" data-aos="fade-up"><h3>11th</h3><p>Center Branch</p></div>
-    <div class="stat-box" data-aos="fade-up" data-aos-delay="100"><h3>100%</h3><p>RCI Certified Specialists</p></div>
-    <div class="stat-box" data-aos="fade-up" data-aos-delay="200"><h3>Digital</h3><p>Diagnostic Audio Lab</p></div>
-    <div class="stat-box" data-aos="fade-up" data-aos-delay="300"><h3>Pediatric</h3><p>& Adult Rehabilitation</p></div>
-</div>
-
-<!-- 3D INTERACTIVE EXPLODING & RECONNECTING DEVICE LAB -->
-<section class="cinematic-3d-section" id="cinematic-lab">
-    <div class="exploded-lab-grid">
-        <div data-aos="fade-right">
-            <span class="section-tag">Interactive Micro-Engineering</span>
-            <h2 style="font-size: clamp(2rem, 3.5vw, 2.7rem); line-height: 1.25; margin-bottom: 20px;">
-                Anatomy of Precision Hearing in Motion.
-            </h2>
-            <p style="color: #94A3B8; line-height: 1.7; margin-bottom: 15px;">
-                Experience the harmony of medical nano-engineering. Scroll into view to watch the hearing device automatically detach into its core acoustic components, or move your mouse to explore the device in 3D space.
-            </p>
-
-            <div class="lab-hint">
-                <i class="fas fa-hand-pointer"></i> Click device or move cursor to interact
-            </div>
-        </div>
-
-        <div class="lab-interactive-stage" id="labStage" data-aos="zoom-in" onclick="toggleExplodedClick()">
-            <div class="exploded-device-wrap" id="device3DContainer">
-                <div class="device-float-carrier">
-                    
-                    <div class="telemetry-badge tb-1">
-                        <i class="fas fa-microchip" style="color: var(--accent);"></i> AI Neural Core
-                    </div>
-                    <div class="telemetry-badge tb-2">
-                        <i class="fas fa-shield-halved" style="color: #60A5FA;"></i> IP68 Titanium Shell
-                    </div>
-                    <div class="telemetry-badge tb-3">
-                        <i class="fas fa-ear-listen" style="color: #FCD34D;"></i> Acoustic Silicone Dome
-                    </div>
-
-                    <svg viewBox="0 0 320 380" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
-                        <defs>
-                            <linearGradient id="shellShader" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" stop-color="#FFFFFF" />
-                                <stop offset="35%" stop-color="#CFE5EB" />
-                                <stop offset="70%" stop-color="#6F98A6" />
-                                <stop offset="100%" stop-color="#1B3A45" />
-                            </linearGradient>
-                            <linearGradient id="chipShader" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" stop-color="#00D4B2" />
-                                <stop offset="100%" stop-color="#005A60" />
-                            </linearGradient>
-                            <radialGradient id="domeShader" cx="40%" cy="40%" r="60%">
-                                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
-                                <stop offset="70%" stop-color="#B2D8DF" />
-                                <stop offset="100%" stop-color="#4F7980" />
-                            </radialGradient>
-                        </defs>
-
-                        <path class="part-titanium-shell" d="M190 50 C240 55, 260 105, 255 190 C250 255, 210 295, 165 290 C135 285, 155 230, 170 190 C185 150, 170 70, 190 50 Z" fill="url(#shellShader)" />
-
-                        <g class="part-microphones">
-                            <circle cx="210" cy="75" r="4" fill="#0A1820" />
-                            <circle cx="230" cy="105" r="4" fill="#0A1820" />
-                        </g>
-
-                        <rect class="part-ai-processor" x="180" y="145" width="26" height="34" rx="4" fill="url(#chipShader)" stroke="#FFFFFF" stroke-width="1.2" />
-
-                        <path class="part-acoustic-tube" d="M190 50 C170 30, 120 35, 100 85 C85 130, 95 180, 115 210" stroke="#89B8C2" stroke-width="5" stroke-linecap="round" fill="none" />
-
-                        <ellipse class="part-silicone-dome" cx="120" cy="218" rx="22" ry="18" fill="url(#domeShader)" />
+    <!-- ===================================================================== -->
+    <!-- 2. MULTI-PAGE STICKY GLASSMORPHIC NAVIGATION BAR                      -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-50 glass-nav border-b border-slate-200/90 shadow-2xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-18 flex items-center justify-between">
+            <!-- Brand Identity -->
+            <a href="/" class="flex items-center gap-3 group">
+                <img src="logo.png" alt="Life Audiology & Speech Therapy Centre Vatakara" class="h-9 sm:h-10 w-auto object-contain"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="hidden w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-navy-850 items-center justify-center shadow-sm group-hover:bg-ocean-600 transition-colors">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#00E5C3" stroke-width="2.4" stroke-linecap="round" class="w-5 h-5">
+                        <path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4" />
                     </svg>
                 </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- CLINICAL SERVICES SECTION -->
-<section class="section-wrap" id="services">
-    <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">Clinical Excellence</span>
-        <h2 class="section-heading">Comprehensive Audiology & Speech Solutions</h2>
-    </div>
-
-    <div class="bento-grid">
-        <div class="bento-card" data-aos="fade-up">
-            <div>
-                <div class="bento-icon-circle"><i class="fas fa-ear-listen"></i></div>
-                <h3>Advanced Audiology</h3>
-                <p>Pure Tone, Speech, & Immittance Audiometry, along with specialized Newborn OAE hearing screenings.</p>
-            </div>
-            <a href="/services" class="bento-link">Learn Test Details <i class="fas fa-arrow-right"></i></a>
-        </div>
-
-        <div class="bento-card" data-aos="fade-up" data-aos-delay="100">
-            <div>
-                <div class="bento-icon-circle"><i class="fas fa-comments"></i></div>
-                <h3>Speech & Language Rehab</h3>
-                <p>Evidence-based interventions for child speech delay, stammering, autism communication, and voice disorders.</p>
-            </div>
-            <a href="/services" class="bento-link">Explore Therapies <i class="fas fa-arrow-right"></i></a>
-        </div>
-
-        <div class="bento-card" data-aos="fade-up" data-aos-delay="200">
-            <div>
-                <div class="bento-icon-circle"><i class="fas fa-headset"></i></div>
-                <h3>Digital Hearing Aid Lab</h3>
-                <p>Live hearing aid trials, custom ear-mold fitting, programming, and comprehensive warranty service.</p>
-            </div>
-            <a href="/services" class="bento-link">View Device Trials <i class="fas fa-arrow-right"></i></a>
-        </div>
-    </div>
-</section>
-
-<!-- AUTHORIZED GLOBAL HEARING AID BRANDS OVERVIEW (USING YOUR EXACT UPLOADED FILENAMES) -->
-<section class="section-wrap" id="brands-overview" style="background: #ffffff; border-radius: 32px; margin: 30px auto; box-shadow: 0 10px 40px rgba(0,0,0,0.03);">
-    <div class="section-header" data-aos="fade-up">
-        <span class="section-tag" style="color: var(--secondary);">Authorized Global Partners</span>
-        <h2 class="section-heading">Premier Digital Hearing Aid Brands</h2>
-        <p style="color: var(--text-muted); margin-top: 10px;">We program, custom fit, and service international hearing aid technology calibrated specifically to your audiogram in Vatakara.</p>
-    </div>
-
-    <div class="home-brand-grid">
-        <!-- Phonak -->
-        <div class="home-brand-card" data-aos="fade-up">
-            <div>
-                <div class="home-brand-thumb">
-                    <img src="assets/images/Phonak.png" alt="Phonak Hearing Aids Vatakara" loading="lazy" onerror="this.onerror=null; this.src='Phonak.png';">
+                <div class="leading-tight">
+                    <span class="font-display font-extrabold text-navy-900 text-sm sm:text-base tracking-tight block">
+                        LIFE AUDIOLOGY
+                    </span>
+                    <span class="text-[10px] sm:text-[11px] font-bold text-ocean-600 tracking-widest uppercase block">
+                        &amp; Speech Therapy
+                    </span>
                 </div>
-                <span class="home-brand-badge">Universal Bluetooth</span>
-                <h4>Phonak</h4>
-                <p>Hands-free direct audio streaming to Android & iPhone with AutoSense OS acoustic adaptation.</p>
+            </a>
+
+            <!-- Exact Multi-Page Desktop Navigation -->
+            <nav class="hidden xl:flex items-center gap-6 text-[13.5px] font-bold text-slate-700">
+                <a href="/" class="text-ocean-600 font-extrabold transition-colors">Home</a>
+                <a href="/services" class="hover:text-ocean-600 transition-colors">Clinical Services</a>
+                <a href="/#brands-overview" class="hover:text-ocean-600 transition-colors">Hearing Aid Brands</a>
+                <a href="/#cinematic-lab" class="hover:text-ocean-600 transition-colors">3D Device Lab</a>
+                <a href="/#assessment" class="hover:text-ocean-600 transition-colors">Self-Test</a>
+                <a href="/about" class="hover:text-ocean-600 transition-colors">About Specialist</a>
+                <a href="/contact" class="hover:text-ocean-600 transition-colors">Contact</a>
+            </nav>
+
+            <!-- Single Clean Book Consultation CTA + Mobile Drawer Button -->
+            <div class="flex items-center gap-2.5 sm:gap-3">
+                <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20a%20consultation." target="_blank" rel="noopener"
+                   class="magnetic-btn inline-flex items-center gap-2 bg-navy-850 hover:bg-ocean-600 text-white text-xs sm:text-sm font-bold px-4 sm:px-5 py-2.5 rounded-full shadow-sm">
+                    <i class="fas fa-calendar-check text-teal-400"></i>
+                    <span>Book Consultation</span>
+                </a>
+                <button id="mobileMenuBtn" aria-label="Toggle Menu" class="xl:hidden p-2.5 rounded-xl text-navy-900 hover:bg-slate-100 transition-colors cursor-pointer">
+                    <i class="fas fa-bars text-lg"></i>
+                </button>
             </div>
-            <a href="/services#brands" class="home-brand-link">Explore Phonak Specs &rarr;</a>
         </div>
 
-        <!-- Oticon -->
-        <div class="home-brand-card" data-aos="fade-up" data-aos-delay="100">
-            <div>
-                <div class="home-brand-thumb">
-                    <img src="assets/images/oticon.png" alt="Oticon Hearing Aids Vatakara" loading="lazy" onerror="this.onerror=null; this.src='oticon.png';">
+        <!-- Multi-Page Mobile & Tablet Drawer -->
+        <div id="mobileMenu" class="hidden xl:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-2 text-sm font-bold text-slate-800 shadow-lg">
+            <a href="/" class="block py-2 border-b border-slate-100 text-ocean-600">Home</a>
+            <a href="/services" class="block py-2 border-b border-slate-100 hover:text-ocean-600">Clinical Services</a>
+            <a href="/#brands-overview" class="block py-2 border-b border-slate-100 hover:text-ocean-600">Hearing Aid Brands</a>
+            <a href="/#cinematic-lab" class="block py-2 border-b border-slate-100 hover:text-ocean-600">3D Device Lab</a>
+            <a href="/#assessment" class="block py-2 border-b border-slate-100 hover:text-ocean-600">Self-Test</a>
+            <a href="/about" class="block py-2 border-b border-slate-100 hover:text-ocean-600">About Specialist</a>
+            <a href="/contact" class="block py-2 hover:text-ocean-600">Contact</a>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- 3. APOLLO-INSPIRED HERO WITH 60FPS ACOUSTIC WAVE & AMBIENT SNOWFALL   -->
+    <!-- ===================================================================== -->
+    <section id="heroSection" aria-label="Clinical Ambient Video & Interactive Acoustic Hero" class="relative w-full min-h-[590px] lg:min-h-[670px] flex flex-col justify-between bg-navy-950 overflow-hidden">
+
+        <!-- Full-Bleed Ambient Clinic Video Background -->
+        <video id="clinicHeroVideo"
+               class="absolute inset-0 w-full h-full object-cover object-center scale-[1.01]"
+               autoplay
+               muted
+               loop
+               playsinline
+               preload="metadata"
+               poster="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=1600">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-doctor-checking-a-patients-hearing-in-a-clinic-40412-large.mp4" type="video/mp4">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-medical-specialist-working-in-a-modern-laboratory-40398-large.mp4" type="video/mp4">
+        </video>
+
+        <!-- Apollo Directional Gradient Scrim -->
+        <div class="absolute inset-0 apollo-video-scrim pointer-events-none"></div>
+
+        <!-- Real-Time 60fps HTML5 Canvas: Acoustic Frequency Wave + Subtle Holiday Snowflakes -->
+        <canvas id="heroAcousticCanvas" class="absolute inset-0 w-full h-full pointer-events-none z-[2]"></canvas>
+
+        <!-- Main Hero Content -->
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 lg:pt-20 pb-12 my-auto">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+                <!-- Left Frosted Narrative Panel -->
+                <div class="max-w-2xl apollo-hero-panel rounded-3xl p-6 sm:p-9 lg:p-10">
+                    <div class="enter-1 inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-navy-950/90 border border-teal-400/60 text-xs font-extrabold text-teal-400 tracking-wider uppercase mb-5">
+                        <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span>
+                        <span>Vatakara • Vadakara • Kozhikode • Kannur</span>
+                    </div>
+
+                    <h1 class="enter-2 font-display font-extrabold text-[clamp(1.95rem,4.2vw,3.45rem)] text-white tracking-tight leading-[1.11] mb-4 hero-text-shadow">
+                        15+ Years of Precision Hearing &amp; <span class="text-teal-400">Speech Care.</span>
+                    </h1>
+
+                    <p class="enter-3 text-slate-100 text-[clamp(0.95rem,1.4vw,1.125rem)] leading-relaxed mb-7 font-medium">
+                        RCI-certified audiology diagnostics, authorized digital hearing aid trials, and speech rehabilitation across <strong class="text-white font-bold">Vatakara, Kozhikode (Calicut), and Kannur</strong> — now expanded to <strong class="text-teal-400 font-bold">11 branches</strong> &amp; available inside <strong class="text-teal-400 font-bold">Ceeyam Hospital, Vatakara</strong>.
+                    </p>
+
+                    <!-- Single Clean Primary CTA -->
+                    <div class="enter-4 flex flex-wrap items-center gap-5">
+                        <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20a%20clinical%20consultation." target="_blank" rel="noopener"
+                           class="magnetic-btn inline-flex items-center gap-3 bg-teal-400 hover:bg-teal-500 text-navy-950 font-extrabold text-sm sm:text-base px-7 py-3.5 rounded-full shadow-lg shadow-teal-400/25">
+                            <i class="fab fa-whatsapp text-lg"></i>
+                            <span>Book Consultation</span>
+                        </a>
+                        <a href="tel:+918921015858" class="inline-flex items-center gap-2 text-slate-200 hover:text-teal-400 font-bold text-sm transition-colors">
+                            <i class="fas fa-phone-alt text-teal-400"></i>
+                            <span>+91 89210 15858</span>
+                        </a>
+                    </div>
                 </div>
-                <span class="home-brand-badge">BrainHearing™ AI</span>
-                <h4>Oticon</h4>
-                <p>Deep Neural Network (DNN) chip providing a 360° natural open soundscape without listening fatigue.</p>
-            </div>
-            <a href="/services#brands" class="home-brand-link">Explore Oticon Specs &rarr;</a>
-        </div>
 
-        <!-- Signia -->
-        <div class="home-brand-card" data-aos="fade-up" data-aos-delay="200">
-            <div>
-                <div class="home-brand-thumb">
-                    <img src="assets/images/signia.png" alt="Signia Hearing Aids Vatakara" loading="lazy" onerror="this.onerror=null; this.src='signia.png';">
+                <!-- Right Ambient Telemetry Badge & Video Control -->
+                <div class="self-start lg:self-end flex flex-col items-start lg:items-end gap-2.5">
+                    <div class="hidden sm:inline-flex items-center gap-2 bg-navy-950/75 backdrop-blur-md border border-teal-400/30 text-teal-400 text-[11px] font-mono font-bold px-3.5 py-1.5 rounded-full">
+                        <i class="fas fa-wave-square"></i>
+                        <span>LIVE ACOUSTIC FIELD • MOVE CURSOR</span>
+                    </div>
+                    <button type="button" id="videoToggleBtn" onclick="toggleClinicVideo()"
+                            class="inline-flex items-center gap-2.5 bg-navy-950/85 hover:bg-navy-900 backdrop-blur-md border border-white/20 text-slate-200 hover:text-white text-xs font-mono font-bold px-4 py-2 rounded-full transition-all cursor-pointer">
+                        <i id="videoToggleIcon" class="fas fa-pause text-teal-400"></i>
+                        <span id="videoToggleLabel">AMBIENT CLINIC VIEW</span>
+                    </button>
                 </div>
-                <span class="home-brand-badge">Own Voice Processing</span>
-                <h4>Signia</h4>
-                <p>Dual-processor Augmented Focus technology that preserves natural own-voice perception.</p>
             </div>
-            <a href="/services#brands" class="home-brand-link">Explore Signia Specs &rarr;</a>
         </div>
+    </section>
 
-        <!-- GN ReSound -->
-        <div class="home-brand-card" data-aos="fade-up" data-aos-delay="300">
-            <div>
-                <div class="home-brand-thumb">
-                    <img src="assets/images/resound.png" alt="GN ReSound Hearing Aids Vatakara" loading="lazy" onerror="this.onerror=null; this.src='https://www.gnhearing.com/-/media/partnerportal/resound/products/omnia/full-line-up/lifestyle/1800x1800/rs_omnia_minirie_hero_light-bg-1800x1800.ashx?h=1800&w=1800&la=en-IN&hash=CEFC9395384C9251626C243053A064B2';">
+    <!-- ===================================================================== -->
+    <!-- 4. ANIMATED 4-COLUMN MILESTONE COUNTER STRIP                          -->
+    <!-- ===================================================================== -->
+    <section aria-label="Clinic Milestones" class="bg-navy-850 text-white border-y border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+                <div class="p-3">
+                    <div class="font-display font-black text-3xl sm:text-4xl text-teal-400 tracking-tight">
+                        <span class="count-up" data-target="15" data-suffix="+ Yrs">15+ Yrs</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-300 font-semibold mt-1">Clinical Legacy</p>
                 </div>
-                <span class="home-brand-badge">M&RIE In-Ear Mic</span>
-                <h4>GN ReSound</h4>
-                <p>Organic 3rd microphone inside ear canal for natural spatial localization & wind protection.</p>
-            </div>
-            <a href="/services#brands" class="home-brand-link">Explore ReSound Specs &rarr;</a>
-        </div>
-
-        <!-- Rexton -->
-        <div class="home-brand-card" data-aos="fade-up" data-aos-delay="400">
-            <div>
-                <div class="home-brand-thumb">
-                    <img src="assets/images/Rexton.png" alt="Rexton Hearing Aids Vatakara" loading="lazy" onerror="this.onerror=null; this.src='Rexton.png';">
+                <div class="p-3">
+                    <div class="font-display font-black text-3xl sm:text-4xl text-teal-400 tracking-tight">
+                        <span class="count-up" data-target="11" data-suffix="th">11th</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-300 font-semibold mt-1">Expanding Center Branch</p>
                 </div>
-                <span class="home-brand-badge">Rugged BiCore</span>
-                <h4>Rexton</h4>
-                <p>Moisture-proof and dust-sealed durable casings engineered for long battery life and high value.</p>
+                <div class="p-3">
+                    <div class="font-display font-black text-3xl sm:text-4xl text-teal-400 tracking-tight">Ceeyam</div>
+                    <p class="text-xs sm:text-sm text-slate-300 font-semibold mt-1">Hospital Desk (Mon–Sat)</p>
+                </div>
+                <div class="p-3">
+                    <div class="font-display font-black text-3xl sm:text-4xl text-teal-400 tracking-tight">
+                        <span class="count-up" data-target="100" data-suffix="%">100%</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-300 font-semibold mt-1">RCI Certified Specialists</p>
+                </div>
             </div>
-            <a href="/services#brands" class="home-brand-link">Explore Rexton Specs &rarr;</a>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- BILINGUAL SELF-ASSESSMENT QUIZ HUB -->
-<section class="section-wrap" id="assessment">
-    <div class="quiz-container" data-aos="zoom-in">
-        <div>
-            <span class="section-tag" style="color: var(--accent);">Self-Screening Tool</span>
-            <h2 style="font-size: clamp(1.8rem, 3vw, 2.5rem); line-height: 1.25; margin-bottom: 12px;">
-                Find the Recommended Service for Your Symptoms.
-            </h2>
-            <p style="font-family: 'Baloo Chettan 2', cursive; font-size: 1.15rem; color: #E2E8F0; margin-bottom: 15px;">
-                നിങ്ങളുടെ ബുദ്ധിമുട്ടുകൾ തിരഞ്ഞെടുത്ത് കൃത്യമായ പരിഹാരം അറിയൂ.
+    <!-- ===================================================================== -->
+    <!-- 5. AUTOMATICALLY MOVING 15+ YEARS LEGACY & CEEYAM HOSPITAL SHOWCASE   -->
+    <!-- ===================================================================== -->
+    <section id="ceeyam-milestone" class="bg-gradient-to-b from-white via-sky-50/60 to-white border-b border-slate-200 py-16 sm:py-20 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                <!-- Left Editorial Narrative & Bilingual Announcement (6 Columns) -->
+                <div class="lg:col-span-6">
+                    <div class="legacy-glow-badge inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-900 font-mono text-xs font-extrabold tracking-wider uppercase mb-5">
+                        <span class="w-2 h-2 rounded-full bg-emerald-600 animate-ping"></span>
+                        <span>15+ Years Legacy • New Service Desk in Vatakara</span>
+                    </div>
+
+                    <h2 class="font-display font-extrabold text-[clamp(1.8rem,3.3vw,2.65rem)] text-navy-850 tracking-tight leading-[1.16] mb-4">
+                        15+ Years of Hearing &amp; Speech Care — Now Also Inside <span class="text-ocean-600">Ceeyam Hospital</span>
+                    </h2>
+
+                    <p class="font-malayalam text-lg sm:text-xl font-bold text-navy-900 mb-3.5 leading-snug">
+                        15 വർഷത്തിലേറെയായി സ്പീച്ച് &amp; ഹിയറിംഗ് മേഖലയിൽ സേവനം നൽകിവരുന്ന Life Audiology ഇനി സീയം ഹോസ്പിറ്റലിലും ലഭ്യമാണ്.
+                    </p>
+
+                    <p class="text-slate-700 text-sm sm:text-base leading-relaxed mb-6 font-medium">
+                        From our founding in <strong class="text-navy-900">2011</strong> to our <strong class="text-navy-900">11th branch milestone</strong>, we now serve patients directly inside <strong class="text-navy-900">Ceeyam Hospital, Vatakara</strong> (<strong class="text-navy-900">Monday to Saturday, Closed Sundays</strong>) alongside our Main Center opposite Ceeyam Hospital.
+                    </p>
+
+                    <!-- 3 Floating Service Pills -->
+                    <div class="flex flex-wrap items-center gap-2.5 mb-7">
+                        <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-300 text-xs font-bold text-navy-900 shadow-2xs">
+                            👂 Hearing Tests (കേൾവി പരിശോധന)
+                        </span>
+                        <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-300 text-xs font-bold text-navy-900 shadow-2xs">
+                            🦻 Digital Hearing Aids (കേൾവി സഹായികൾ)
+                        </span>
+                        <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-300 text-xs font-bold text-navy-900 shadow-2xs">
+                            🗣️ Speech Therapy (സ്പീച്ച് തെറാപ്പി)
+                        </span>
+                    </div>
+
+                    <!-- Single Clean Inline Action Link Using Official Number (+91 89210 15858) -->
+                    <div class="pt-1">
+                        <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20schedule%20a%20Ceeyam%20Hospital%20or%20Vatakara%20Main%20Center%20appointment." target="_blank" rel="noopener"
+                           class="inline-flex items-center gap-2.5 text-ocean-600 hover:text-navy-900 font-extrabold text-sm sm:text-base underline decoration-teal-400 decoration-2 underline-offset-8 group transition-colors">
+                            <span>Schedule a Ceeyam Hospital Appointment (+91 89210 15858)</span>
+                            <span class="group-hover:translate-x-1.5 transition-transform">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Interactive & Automatically Moving 2D+SVG Motion Stage (6 Columns) -->
+                <div class="lg:col-span-6">
+                    <div class="rounded-3xl bg-white border-2 border-slate-200/90 p-5 sm:p-7 shadow-xl relative overflow-hidden">
+                        <div class="flex items-center justify-between text-[11px] font-mono text-slate-600 pb-3.5 mb-3 border-b border-slate-200 font-bold">
+                            <span class="flex items-center gap-2 text-navy-900">
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                                LIVE CARE JOURNEY • 2011 – 2026
+                            </span>
+                            <span class="text-ocean-600">VATAKARA • MON–SAT</span>
+                        </div>
+
+                        <!-- Automatically Moving 2D+SVG Journey & Acoustic Care Pulse Stage -->
+                        <svg viewBox="0 0 480 310" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+                            <defs>
+                                <linearGradient id="stageBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#F8FAFC" />
+                                    <stop offset="100%" stop-color="#EFF6FF" />
+                                </linearGradient>
+                                <linearGradient id="pulseTrailGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#0A2540" />
+                                    <stop offset="50%" stop-color="#00B89C" />
+                                    <stop offset="100%" stop-color="#0077B6" />
+                                </linearGradient>
+                                <!-- Curved Care Path for Auto-Moving Acoustic Pulse Orb -->
+                                <path id="careJourneyPath" d="M 105 125 C 185 55, 295 55, 375 125" />
+                            </defs>
+
+                            <!-- Stage Backdrop -->
+                            <rect x="4" y="4" width="472" height="302" rx="20" fill="url(#stageBgGrad)" stroke="#CBD5E1" />
+
+                            <!-- Timeline Progress Bar at Top of Stage (2011 -> 11th Branch -> Ceeyam Hospital) -->
+                            <line x1="65" y1="36" x2="415" y2="36" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" />
+                            <line x1="65" y1="36" x2="415" y2="36" stroke="#00B89C" stroke-width="3" stroke-linecap="round" class="animate-path-stream" />
+
+                            <!-- Milestone Node 1: 2011 Founded -->
+                            <circle cx="65" cy="36" r="6" fill="#0A2540" />
+                            <text x="65" y="54" text-anchor="middle" fill="#0A2540" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700">2011 EST.</text>
+
+                            <!-- Milestone Node 2: 15+ Years & 11 Branches -->
+                            <circle cx="240" cy="36" r="7" fill="#00B89C" />
+                            <text x="240" y="54" text-anchor="middle" fill="#0F766E" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800">15+ YRS • 11 BRANCHES</text>
+
+                            <!-- Milestone Node 3: Ceeyam Hospital -->
+                            <circle cx="415" cy="36" r="6" fill="#0077B6" />
+                            <text x="415" y="54" text-anchor="middle" fill="#0077B6" font-family="JetBrains Mono, monospace" font-size="9" font-weight="800">CEEYAM DESK</text>
+
+                            <!-- Base Curved Corridor Track -->
+                            <path d="M 105 125 C 185 55, 295 55, 375 125" stroke="#BAE6FD" stroke-width="6" stroke-linecap="round" fill="none" />
+                            <path d="M 105 125 C 185 55, 295 55, 375 125" stroke="url(#pulseTrailGrad)" stroke-width="3" stroke-linecap="round" fill="none" class="animate-path-stream" />
+
+                            <!-- Automatically Moving Glowing Acoustic Care Pulse Orb Along Path -->
+                            <g>
+                                <circle r="11" fill="#00E5C3" opacity="0.35">
+                                    <animateMotion dur="3.4s" repeatCount="indefinite" rotate="auto">
+                                        <mpath href="#careJourneyPath" />
+                                    </animateMotion>
+                                </circle>
+                                <circle r="5.5" fill="#0A2540" stroke="#00E5C3" stroke-width="2">
+                                    <animateMotion dur="3.4s" repeatCount="indefinite" rotate="auto">
+                                        <mpath href="#careJourneyPath" />
+                                    </animateMotion>
+                                </circle>
+                            </g>
+
+                            <!-- Left Hub: 15+ Years Clinical Legacy (Vatakara Main Center) -->
+                            <g class="animate-float-slow">
+                                <!-- Concentric Sonar Ripples -->
+                                <circle cx="105" cy="125" r="34" fill="none" stroke="#00B89C" stroke-width="2" class="sonar-ring" style="transform-origin: 105px 125px;" />
+                                <circle cx="105" cy="125" r="34" fill="none" stroke="#0077B6" stroke-width="1.5" class="sonar-ring-delay" style="transform-origin: 105px 125px;" />
+                                <!-- Center Circle -->
+                                <circle cx="105" cy="125" r="36" fill="#0A2540" stroke="#00E5C3" stroke-width="2" />
+                                <!-- Animated Soundwave Bars -->
+                                <path d="M91 125v0M98 116v18M105 110v30M112 116v18M119 121v8" stroke="#00E5C3" stroke-width="3" stroke-linecap="round" />
+                                <text x="105" y="180" text-anchor="middle" fill="#0A2540" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="800">15+ Years Legacy</text>
+                                <text x="105" y="195" text-anchor="middle" fill="#475569" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700">Vatakara Main Center</text>
+                            </g>
+
+                            <!-- Center Hub: Unified Care Badge -->
+                            <g>
+                                <rect x="190" y="112" width="100" height="24" rx="12" fill="#0A2540" stroke="#00E5C3" stroke-width="1.2" />
+                                <text x="240" y="128" text-anchor="middle" fill="#00E5C3" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700">UNIFIED CARE</text>
+                            </g>
+
+                            <!-- Right Hub: Ceeyam Hospital Service Desk -->
+                            <g class="animate-float-delayed">
+                                <!-- Concentric Sonar Ripples -->
+                                <circle cx="375" cy="125" r="34" fill="none" stroke="#0284C7" stroke-width="2" class="sonar-ring" style="transform-origin: 375px 125px;" />
+                                <circle cx="375" cy="125" r="34" fill="none" stroke="#00B89C" stroke-width="1.5" class="sonar-ring-delay" style="transform-origin: 375px 125px;" />
+                                <!-- Hospital Circle -->
+                                <circle cx="375" cy="125" r="36" fill="#0077B6" stroke="#38BDF8" stroke-width="2" />
+                                <rect x="360" y="110" width="30" height="30" rx="8" fill="#FFFFFF" />
+                                <path d="M375 117v16M367 125h16" stroke="#DC2626" stroke-width="3.5" stroke-linecap="round" />
+                                <text x="375" y="180" text-anchor="middle" fill="#0A2540" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="800">Ceeyam Hospital</text>
+                                <text x="375" y="195" text-anchor="middle" fill="#475569" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700">Service Desk • Mon–Sat</text>
+                            </g>
+
+                            <!-- Floating Service Capability Pills Inside Stage -->
+                            <g>
+                                <rect x="28" y="214" width="132" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1" />
+                                <text x="94" y="229" text-anchor="middle" fill="#0A2540" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="700">👂 Hearing Tests</text>
+
+                                <rect x="174" y="214" width="132" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1" />
+                                <text x="240" y="229" text-anchor="middle" fill="#0A2540" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="700">🦻 Digital Hearing Aids</text>
+
+                                <rect x="320" y="214" width="132" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1" />
+                                <text x="386" y="229" text-anchor="middle" fill="#0A2540" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="700">🗣️ Speech Therapy</text>
+                            </g>
+
+                            <!-- Bottom Schedule & Official Helpline Bar -->
+                            <rect x="28" y="252" width="424" height="38" rx="19" fill="#0A2540" />
+                            <text x="240" y="275" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">
+                                📅 Mon–Sat (Closed Sundays) • 📞 +91 89210 15858
+                            </text>
+                        </svg>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. CLINICAL SERVICES BENTO GRID                                       -->
+    <!-- ===================================================================== -->
+    <section id="services-overview" class="py-16 sm:py-20 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+            <div>
+                <span class="text-xs font-extrabold uppercase tracking-widest text-ocean-600 block mb-2">
+                    Clinical Excellence • North Kerala
+                </span>
+                <h2 class="font-display font-extrabold text-[clamp(1.75rem,3vw,2.5rem)] text-navy-850 tracking-tight">
+                    Comprehensive Audiology &amp; Speech Care.
+                </h2>
+            </div>
+            <p class="text-sm text-slate-700 max-w-md leading-relaxed font-medium">
+                Serving patients across <strong class="text-navy-900">Vatakara, Vadakara, Kozhikode (Calicut), and Kannur</strong> with computerized diagnostics and individualized rehabilitation.
             </p>
-            <p style="color: #CBD5E1; line-height: 1.6; margin-bottom: 25px; font-size: 0.95rem;">
-                Select your primary concern below. Our system will immediately identify your clinical match and generate a direct WhatsApp booking link with pre-filled test details.
-            </p>
-            <div style="font-size: 0.88rem; color: var(--accent); font-weight: 700;">
-                <i class="fas fa-user-shield"></i> Confidential & Verified by Certified Clinicians
-            </div>
         </div>
 
-        <div class="quiz-form">
-            <div class="quiz-option" onclick="handleOptionSelect(this, 'Pure Tone & Speech Audiometry Assessment', 'പ്യുവർ ടോൺ & സ്പീച്ച് ഓഡിയോമെട്രി പരിശോധന')">
-                <i class="fas fa-circle-check"></i>
-                <div class="quiz-option-text">
-                    <span class="en-txt">Asking people to repeat / TV volume is louder than normal</span>
-                    <span class="ml-txt">മറ്റുള്ളവർ പറയുന്നത് ആവർത്തിക്കാൻ ആവശ്യപ്പെടുക / ടിവി ശബ്ദം കൂടുതൽ വെക്കുക</span>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Card 1 -->
+            <div class="smooth-card bg-white rounded-3xl p-7 sm:p-8 border border-slate-200 shadow-2xs hover:shadow-xl hover:border-ocean-600/50 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-sky-100 text-ocean-600 flex items-center justify-center text-xl">
+                            <i class="fas fa-wave-square"></i>
+                        </div>
+                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-slate-100 text-slate-700">
+                            PTA • OAE • BERA
+                        </span>
+                    </div>
+                    <h3 class="font-display font-extrabold text-xl text-navy-850 mb-2.5">Advanced Audiology</h3>
+                    <p class="text-slate-700 text-sm leading-relaxed font-medium mb-6">
+                        Pure Tone, Speech, &amp; Immittance Audiometry, along with specialized Newborn OAE hearing screenings in sound-treated booths.
+                    </p>
+                </div>
+                <a href="/services" class="inline-flex items-center gap-2 text-sm font-extrabold text-ocean-600 hover:text-navy-900 transition-colors group">
+                    <span>Learn Test Details</span>
+                    <i class="fas fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="smooth-card bg-white rounded-3xl p-7 sm:p-8 border border-slate-200 shadow-2xs hover:shadow-xl hover:border-ocean-600/50 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-50 text-emerald-800">
+                            RCI CERTIFIED
+                        </span>
+                    </div>
+                    <h3 class="font-display font-extrabold text-xl text-navy-850 mb-2.5">Speech &amp; Language Rehab</h3>
+                    <p class="text-slate-700 text-sm leading-relaxed font-medium mb-6">
+                        Evidence-based interventions for child speech delay, stammering, autism communication, and adult voice disorders.
+                    </p>
+                </div>
+                <a href="/services" class="inline-flex items-center gap-2 text-sm font-extrabold text-emerald-700 hover:text-navy-900 transition-colors group">
+                    <span>Explore Therapies</span>
+                    <i class="fas fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="smooth-card md:col-span-2 lg:col-span-1 bg-white rounded-3xl p-7 sm:p-8 border border-slate-200 shadow-2xs hover:shadow-xl hover:border-ocean-600/50 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-xl">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-indigo-50 text-indigo-800">
+                            LIVE TRIALS
+                        </span>
+                    </div>
+                    <h3 class="font-display font-extrabold text-xl text-navy-850 mb-2.5">Digital Hearing Aid Lab</h3>
+                    <p class="text-slate-700 text-sm leading-relaxed font-medium mb-6">
+                        Live hearing aid trials, custom ear-mold fitting, real-ear programming, and comprehensive warranty service.
+                    </p>
+                </div>
+                <a href="/services" class="inline-flex items-center gap-2 text-sm font-extrabold text-indigo-700 hover:text-navy-900 transition-colors group">
+                    <span>View Device Trials</span>
+                    <i class="fas fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. REWORKED ANATOMICALLY SCULPTED 3D RIC HEARING AID ENGINEERING LAB  -->
+    <!-- ===================================================================== -->
+    <section id="cinematic-lab" class="blueprint-bg text-white py-16 sm:py-20 lg:py-24 border-y border-slate-800 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+                <div>
+                    <div class="inline-flex items-center gap-2 text-teal-400 font-mono text-xs font-extrabold uppercase tracking-widest mb-3">
+                        <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span>
+                        <span>3D Sculpted RIC Hearing Aid Engineering Lab</span>
+                    </div>
+                    <h2 class="font-display font-extrabold text-[clamp(1.75rem,3vw,2.5rem)] tracking-tight text-white">
+                        Original Micro-Acoustic Architecture.
+                    </h2>
+                    <p class="text-slate-200 text-sm sm:text-base mt-2 max-w-2xl font-medium">
+                        Inspect an anatomically sculpted Receiver-In-Canal (RIC) hearing instrument in 360°. Drag to rotate, pinch/scroll to zoom, or click <strong class="text-teal-400">Explode Components</strong> for a smooth `lerp` separation of internal modules.
+                    </p>
+                </div>
+
+                <!-- Smooth Explode & Turntable Controls -->
+                <div class="flex flex-wrap items-center gap-2.5 self-start lg:self-auto">
+                    <button type="button" id="toggleExplodeBtn" onclick="toggleExplodeState()"
+                            class="magnetic-btn inline-flex items-center gap-2.5 bg-teal-400 hover:bg-teal-500 text-navy-950 font-extrabold text-xs sm:text-sm px-5 py-3 rounded-2xl shadow-lg shadow-teal-400/20 cursor-pointer">
+                        <i id="explodeBtnIcon" class="fas fa-expand-arrows-alt"></i>
+                        <span id="explodeBtnLabel">Explode Components</span>
+                    </button>
+
+                    <button type="button" id="toggleRotateBtn" onclick="toggleAutoRotate()"
+                            class="inline-flex items-center gap-2 bg-navy-950 hover:bg-navy-900 border border-slate-700 text-slate-200 hover:text-white font-mono font-bold text-xs px-4 py-3 rounded-2xl transition-colors cursor-pointer">
+                        <i id="rotateBtnIcon" class="fas fa-sync-alt text-teal-400 fa-spin"></i>
+                        <span id="rotateBtnLabel">Turntable: ON</span>
+                    </button>
                 </div>
             </div>
 
-            <div class="quiz-option" onclick="handleOptionSelect(this, 'Digital Hearing Aid Assessment & Trial', 'ഡിജിറ്റൽ ഹിയറിംഗ് എയ്ഡ് ട്രയലും പരിശോധനയും')">
-                <i class="fas fa-circle-check"></i>
-                <div class="quiz-option-text">
-                    <span class="en-txt">Difficulty following conversations in crowded or noisy places</span>
-                    <span class="ml-txt">തിരക്കുള്ള സ്ഥലങ്ങളിൽ ആളുകൾ സംസാരിക്കുന്നത് മനസ്സിലാക്കാൻ പ്രയാസം</span>
+            <div class="relative rounded-3xl border border-teal-400/35 bg-navy-950/90 shadow-2xl overflow-hidden">
+                <!-- Technical HUD Labels -->
+                <div class="absolute top-4 left-4 sm:left-5 z-10 pointer-events-none font-mono text-[10px] sm:text-[11px] text-slate-200 space-y-1 bg-navy-950/90 px-3.5 py-2.5 rounded-xl border border-white/10">
+                    <div class="text-teal-400 font-bold">MODEL // RIC-PEARL-CHAMPAGNE</div>
+                    <div id="hudStateLabel">STATE: ASSEMBLED ERGONOMIC CHASSIS</div>
+                </div>
+                <div class="absolute top-4 right-5 z-10 pointer-events-none font-mono text-[11px] text-slate-200 text-right hidden sm:block bg-navy-950/90 px-3.5 py-2.5 rounded-xl border border-white/10">
+                    <div>360° ORBITCONTROLS</div>
+                    <div class="text-teal-400 font-bold">PBR CLEARCOAT • IP68 SEALED</div>
+                </div>
+
+                <!-- Floating Telemetry Callouts (Revealed smoothly when Exploded) -->
+                <div id="explodedTelemetryHUD" class="opacity-0 pointer-events-none transition-opacity duration-500 absolute inset-0 z-10">
+                    <div class="absolute top-20 right-4 sm:right-10 bg-navy-950/95 border border-amber-300/70 rounded-xl px-3.5 py-2 shadow-lg">
+                        <div class="font-mono text-[10px] text-amber-300 font-bold">01 // ERGONOMIC HOUSING</div>
+                        <div class="text-xs font-extrabold text-white">Pearl-Champagne BTE Shell</div>
+                    </div>
+                    <div class="absolute top-1/2 -translate-y-1/2 left-4 sm:left-10 bg-navy-950/95 border border-teal-400 rounded-xl px-3.5 py-2 shadow-lg">
+                        <div class="font-mono text-[10px] text-teal-400 font-bold">02 // AI SOUND ENGINE</div>
+                        <div class="text-xs font-extrabold text-white">Neural DSP Microchip</div>
+                    </div>
+                    <div class="absolute top-20 left-1/2 -translate-x-1/2 bg-navy-950/95 border border-sky-400 rounded-xl px-3.5 py-2 shadow-lg hidden md:block">
+                        <div class="font-mono text-[10px] text-sky-400 font-bold">03 // ACOUSTIC SENSORS</div>
+                        <div class="text-xs font-extrabold text-white">Dual Beamforming Mic Array</div>
+                    </div>
+                    <div class="absolute bottom-14 left-4 sm:left-12 bg-navy-950/95 border border-amber-400 rounded-xl px-3.5 py-2 shadow-lg hidden sm:block">
+                        <div class="font-mono text-[10px] text-amber-400 font-bold">04 // POWER MODULE</div>
+                        <div class="text-xs font-extrabold text-white">Rechargeable Li-Ion Cell</div>
+                    </div>
+                    <div class="absolute bottom-14 right-4 sm:right-12 bg-navy-950/95 border border-teal-400 rounded-xl px-3.5 py-2 shadow-lg">
+                        <div class="font-mono text-[10px] text-teal-400 font-bold">05 // IN-CANAL RECEIVER</div>
+                        <div class="text-xs font-extrabold text-white">Tube &amp; Silicone Ear Dome</div>
+                    </div>
+                </div>
+
+                <!-- 3D WebGL Responsive Canvas Container -->
+                <div id="threeCanvasContainer" class="w-full h-[380px] sm:h-[440px] lg:h-[490px] cursor-grab active:cursor-grabbing touch-none"></div>
+
+                <div class="px-5 py-3 bg-navy-950 border-t border-slate-800 flex items-center justify-between font-mono text-[11px] text-slate-300 font-bold">
+                    <span><i class="fas fa-hand-pointer text-teal-400 mr-1.5"></i>Drag 360° • Scroll/Pinch to Zoom</span>
+                    <span>VATAKARA DIGITAL AUDIO LAB</span>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <div class="quiz-option" onclick="handleOptionSelect(this, 'Pediatric Speech-Language Evaluation', 'കുട്ടികൾക്കായുള്ള സ്പീച്ച് തെറാപ്പിയും വിലയിരുത്തലും')">
-                <i class="fas fa-circle-check"></i>
-                <div class="quiz-option-text">
-                    <span class="en-txt">Child speech delay / misarticulation / unclear pronunciation</span>
-                    <span class="ml-txt">കുട്ടികളിലെ സംസാര വൈകൽ, വാക്കുകളിലെ ഉച്ചാരണ വ്യക്തതക്കുറവ്</span>
+    <!-- ===================================================================== -->
+    <!-- 8. AUTHORIZED GLOBAL HEARING AID BRANDS SHOWCASE                      -->
+    <!-- ===================================================================== -->
+    <section id="brands-overview" class="py-16 sm:py-20 lg:py-24 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-ocean-600 block mb-2">
+                        Authorized Global Partners
+                    </span>
+                    <h2 class="font-display font-extrabold text-[clamp(1.75rem,3vw,2.5rem)] text-navy-850 tracking-tight">
+                        Premier Digital Hearing Aid Brands.
+                    </h2>
+                </div>
+                <p class="text-sm text-slate-700 max-w-sm font-medium">
+                    Programmed, custom-fitted, and serviced to your audiogram in Vatakara.
+                </p>
+            </div>
+
+            <!-- 5-Brand Responsive Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5">
+                <!-- 1. Phonak -->
+                <div class="smooth-card group rounded-2xl bg-slate-50 border border-slate-200 p-5 flex flex-col justify-between hover:bg-white hover:shadow-xl hover:border-ocean-600/50">
+                    <div>
+                        <div class="h-32 rounded-xl bg-white border border-slate-200/80 flex items-center justify-center p-3 mb-4 overflow-hidden">
+                            <img src="assets/images/Phonak.png" alt="Phonak Hearing Aid Dealer Vatakara" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <svg viewBox="0 0 180 60" class="hidden w-36 h-12" aria-label="Phonak">
+                                <circle cx="24" cy="30" r="14" fill="#65A30D" />
+                                <circle cx="24" cy="30" r="6" fill="#FFFFFF" />
+                                <text x="46" y="36" fill="#1E293B" font-family="Outfit, sans-serif" font-weight="800" font-size="20" letter-spacing="1">PHONAK</text>
+                            </svg>
+                        </div>
+                        <span class="font-mono text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full inline-block mb-2">UNIVERSAL BLUETOOTH</span>
+                        <h3 class="font-display font-extrabold text-base text-navy-850 mb-1">Phonak</h3>
+                        <p class="text-xs text-slate-700 leading-relaxed font-medium mb-4">Hands-free direct audio streaming to Android &amp; iPhone with AutoSense OS adaptation.</p>
+                    </div>
+                    <a href="/services#brands" class="text-xs font-extrabold text-ocean-600 group-hover:text-navy-900 inline-flex items-center gap-1 transition-colors">
+                        <span>Explore Phonak Specs</span>
+                        <span>&rarr;</span>
+                    </a>
+                </div>
+
+                <!-- 2. Oticon -->
+                <div class="smooth-card group rounded-2xl bg-slate-50 border border-slate-200 p-5 flex flex-col justify-between hover:bg-white hover:shadow-xl hover:border-ocean-600/50">
+                    <div>
+                        <div class="h-32 rounded-xl bg-white border border-slate-200/80 flex items-center justify-center p-3 mb-4 overflow-hidden">
+                            <img src="assets/images/oticon.png" alt="Oticon Hearing Aid Dealer Vatakara" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <svg viewBox="0 0 180 60" class="hidden w-36 h-12" aria-label="Oticon">
+                                <circle cx="24" cy="30" r="14" fill="#BE185D" />
+                                <path d="M18 30a6 6 0 1 1 12 0" stroke="#FFFFFF" stroke-width="2.5" fill="none" />
+                                <text x="46" y="36" fill="#1E293B" font-family="Outfit, sans-serif" font-weight="800" font-size="20" letter-spacing="1.5">oticon</text>
+                            </svg>
+                        </div>
+                        <span class="font-mono text-[10px] font-bold text-pink-700 bg-pink-50 px-2.5 py-0.5 rounded-full inline-block mb-2">BRAINHEARING™ AI</span>
+                        <h3 class="font-display font-extrabold text-base text-navy-850 mb-1">Oticon</h3>
+                        <p class="text-xs text-slate-700 leading-relaxed font-medium mb-4">Deep Neural Network (DNN) chip providing a 360° natural open soundscape.</p>
+                    </div>
+                    <a href="/services#brands" class="text-xs font-extrabold text-ocean-600 group-hover:text-navy-900 inline-flex items-center gap-1 transition-colors">
+                        <span>Explore Oticon Specs</span>
+                        <span>&rarr;</span>
+                    </a>
+                </div>
+
+                <!-- 3. Signia -->
+                <div class="smooth-card group rounded-2xl bg-slate-50 border border-slate-200 p-5 flex flex-col justify-between hover:bg-white hover:shadow-xl hover:border-ocean-600/50">
+                    <div>
+                        <div class="h-32 rounded-xl bg-white border border-slate-200/80 flex items-center justify-center p-3 mb-4 overflow-hidden">
+                            <img src="assets/images/signia.png" alt="Signia Hearing Aid Dealer Vatakara" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <svg viewBox="0 0 180 60" class="hidden w-36 h-12" aria-label="Signia">
+                                <path d="M16 36 C16 20, 32 20, 32 36" stroke="#E11D48" stroke-width="4" stroke-linecap="round" fill="none" />
+                                <circle cx="24" cy="18" r="3" fill="#E11D48" />
+                                <text x="44" y="36" fill="#1E293B" font-family="Outfit, sans-serif" font-weight="800" font-size="21" letter-spacing="1">signia</text>
+                            </svg>
+                        </div>
+                        <span class="font-mono text-[10px] font-bold text-rose-700 bg-rose-50 px-2.5 py-0.5 rounded-full inline-block mb-2">OWN VOICE PROCESSING</span>
+                        <h3 class="font-display font-extrabold text-base text-navy-850 mb-1">Signia</h3>
+                        <p class="text-xs text-slate-700 leading-relaxed font-medium mb-4">Dual-processor Augmented Focus preserving natural own-voice perception.</p>
+                    </div>
+                    <a href="/services#brands" class="text-xs font-extrabold text-ocean-600 group-hover:text-navy-900 inline-flex items-center gap-1 transition-colors">
+                        <span>Explore Signia Specs</span>
+                        <span>&rarr;</span>
+                    </a>
+                </div>
+
+                <!-- 4. GN ReSound -->
+                <div class="smooth-card group rounded-2xl bg-slate-50 border border-slate-200 p-5 flex flex-col justify-between hover:bg-white hover:shadow-xl hover:border-ocean-600/50">
+                    <div>
+                        <div class="h-32 rounded-xl bg-white border border-slate-200/80 flex items-center justify-center p-3 mb-4 overflow-hidden">
+                            <img src="assets/images/resound.png" alt="GN ReSound Hearing Aid Dealer Vatakara" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <svg viewBox="0 0 185 60" class="hidden w-40 h-12" aria-label="GN ReSound">
+                                <circle cx="22" cy="30" r="13" fill="#0284C7" />
+                                <path d="M17 30h10M22 25v10" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+                                <text x="42" y="35" fill="#1E293B" font-family="Outfit, sans-serif" font-weight="800" font-size="18" letter-spacing="0.5">ReSound</text>
+                            </svg>
+                        </div>
+                        <span class="font-mono text-[10px] font-bold text-sky-700 bg-sky-50 px-2.5 py-0.5 rounded-full inline-block mb-2">M&amp;RIE IN-EAR MIC</span>
+                        <h3 class="font-display font-extrabold text-base text-navy-850 mb-1">GN ReSound</h3>
+                        <p class="text-xs text-slate-700 leading-relaxed font-medium mb-4">Organic 3rd microphone inside ear canal for natural spatial localization.</p>
+                    </div>
+                    <a href="/services#brands" class="text-xs font-extrabold text-ocean-600 group-hover:text-navy-900 inline-flex items-center gap-1 transition-colors">
+                        <span>Explore ReSound Specs</span>
+                        <span>&rarr;</span>
+                    </a>
+                </div>
+
+                <!-- 5. Rexton -->
+                <div class="smooth-card group rounded-2xl bg-slate-50 border border-slate-200 p-5 flex flex-col justify-between hover:bg-white hover:shadow-xl hover:border-ocean-600/50">
+                    <div>
+                        <div class="h-32 rounded-xl bg-white border border-slate-200/80 flex items-center justify-center p-3 mb-4 overflow-hidden">
+                            <img src="assets/images/Rexton.png" alt="Rexton Hearing Aid Dealer Vatakara" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <svg viewBox="0 0 180 60" class="hidden w-36 h-12" aria-label="Rexton">
+                                <rect x="12" y="18" width="24" height="24" rx="6" fill="#1D4ED8" />
+                                <path d="M18 30l4 4 8-8" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                                <text x="44" y="36" fill="#1E293B" font-family="Outfit, sans-serif" font-weight="800" font-size="20" letter-spacing="1.2">REXTON</text>
+                            </svg>
+                        </div>
+                        <span class="font-mono text-[10px] font-bold text-blue-800 bg-blue-50 px-2.5 py-0.5 rounded-full inline-block mb-2">RUGGED BICORE</span>
+                        <h3 class="font-display font-extrabold text-base text-navy-850 mb-1">Rexton</h3>
+                        <p class="text-xs text-slate-700 leading-relaxed font-medium mb-4">Moisture-proof &amp; dust-sealed durable casings engineered for all-day value.</p>
+                    </div>
+                    <a href="/services#brands" class="text-xs font-extrabold text-ocean-600 group-hover:text-navy-900 inline-flex items-center gap-1 transition-colors">
+                        <span>Explore Rexton Specs</span>
+                        <span>&rarr;</span>
+                    </a>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <div class="quiz-option" onclick="handleOptionSelect(this, 'Tinnitus & Middle Ear Evaluation', 'ടിന്നിറ്റസ് & ഇമ്മറ്റൻസ് ചെവി പരിശോധന')">
-                <i class="fas fa-circle-check"></i>
-                <div class="quiz-option-text">
-                    <span class="en-txt">Continuous ringing/buzzing sensation in ears or ear heaviness</span>
-                    <span class="ml-txt">ചെവിയിൽ നിരന്തരമായ മൂളിച്ചയോ ശബ്ദങ്ങളോ അടച്ചിൽ അനുഭവപ്പെടുകയോ ചെയ്യുക</span>
+    <!-- ===================================================================== -->
+    <!-- 9. BILINGUAL CLINICAL SELF-SCREENING TOOL (ENGLISH + MALAYALAM)       -->
+    <!-- ===================================================================== -->
+    <section id="assessment" class="py-16 sm:py-20 lg:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl bg-navy-900 text-white p-6 sm:p-10 lg:p-12 shadow-xl border border-slate-800">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                <!-- Left Prompt -->
+                <div class="lg:col-span-5">
+                    <span class="font-mono text-xs font-extrabold uppercase tracking-widest text-teal-400 block mb-3">
+                        Self-Screening Tool
+                    </span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl leading-tight text-white mb-3">
+                        Find the Recommended Service for Your Symptoms.
+                    </h2>
+                    <p class="font-malayalam text-base sm:text-lg text-slate-100 mb-4 font-semibold">
+                        നിങ്ങളുടെ ബുദ്ധിമുട്ടുകൾ തിരഞ്ഞെടുത്ത് കൃത്യമായ പരിഹാരം അറിയൂ.
+                    </p>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-medium">
+                        Select your primary concern below to identify your clinical match and book directly at our Vatakara Main Center or Ceeyam Hospital desk.
+                    </p>
+                </div>
+
+                <!-- Right Interactive Symptom Options -->
+                <div class="lg:col-span-7 space-y-3">
+                    <button type="button" onclick="selectSymptom(this, 'Pure Tone & Speech Audiometry Assessment', 'പ്യുവർ ടോൺ & സ്പീച്ച് ഓഡിയോമെട്രി പരിശോധന')"
+                            class="symptom-btn w-full text-left p-4 rounded-2xl bg-white/8 hover:bg-white/14 border border-white/15 transition-all flex items-start gap-3.5 cursor-pointer">
+                        <i class="fas fa-circle-check text-slate-400 mt-1 text-base check-icon"></i>
+                        <div>
+                            <div class="text-sm font-bold text-white">Asking people to repeat / TV volume is louder than normal</div>
+                            <div class="font-malayalam text-xs text-slate-300 mt-0.5">മറ്റുള്ളവർ പറയുന്നത് ആവർത്തിക്കാൻ ആവശ്യപ്പെടുക / ടിവി ശബ്ദം കൂടുതൽ വെക്കുക</div>
+                        </div>
+                    </button>
+
+                    <button type="button" onclick="selectSymptom(this, 'Digital Hearing Aid Assessment & Trial', 'ഡിജിറ്റൽ ഹിയറിംഗ് എയ്ഡ് ട്രയലും പരിശോധനയും')"
+                            class="symptom-btn w-full text-left p-4 rounded-2xl bg-white/8 hover:bg-white/14 border border-white/15 transition-all flex items-start gap-3.5 cursor-pointer">
+                        <i class="fas fa-circle-check text-slate-400 mt-1 text-base check-icon"></i>
+                        <div>
+                            <div class="text-sm font-bold text-white">Difficulty following conversations in crowded or noisy places</div>
+                            <div class="font-malayalam text-xs text-slate-300 mt-0.5">തിരക്കുള്ള സ്ഥലങ്ങളിൽ ആളുകൾ സംസാരിക്കുന്നത് മനസ്സിലാക്കാൻ പ്രയാസം</div>
+                        </div>
+                    </button>
+
+                    <button type="button" onclick="selectSymptom(this, 'Pediatric Speech-Language Evaluation', 'കുട്ടികൾക്കായുള്ള സ്പീച്ച് തെറാപ്പിയും വിലയിരുത്തലും')"
+                            class="symptom-btn w-full text-left p-4 rounded-2xl bg-white/8 hover:bg-white/14 border border-white/15 transition-all flex items-start gap-3.5 cursor-pointer">
+                        <i class="fas fa-circle-check text-slate-400 mt-1 text-base check-icon"></i>
+                        <div>
+                            <div class="text-sm font-bold text-white">Child speech delay / misarticulation / unclear pronunciation</div>
+                            <div class="font-malayalam text-xs text-slate-300 mt-0.5">കുട്ടികളിലെ സംസാര വൈകൽ, വാക്കുകളിലെ ഉച്ചാരണ വ്യക്തതക്കുറവ്</div>
+                        </div>
+                    </button>
+
+                    <button type="button" onclick="selectSymptom(this, 'Tinnitus & Middle Ear Evaluation', 'ടിന്നിറ്റസ് & ഇമ്മറ്റൻസ് ചെവി പരിശോധന')"
+                            class="symptom-btn w-full text-left p-4 rounded-2xl bg-white/8 hover:bg-white/14 border border-white/15 transition-all flex items-start gap-3.5 cursor-pointer">
+                        <i class="fas fa-circle-check text-slate-400 mt-1 text-base check-icon"></i>
+                        <div>
+                            <div class="text-sm font-bold text-white">Continuous ringing/buzzing sensation in ears or ear heaviness</div>
+                            <div class="font-malayalam text-xs text-slate-300 mt-0.5">ചെവിയിൽ നിരന്തരമായ മൂളിച്ചയോ അടച്ചിലോ അനുഭവപ്പെടുക</div>
+                        </div>
+                    </button>
+
+                    <!-- Matched Result Card -->
+                    <div id="screenMatchBox" class="hidden p-4 rounded-2xl bg-teal-400/15 border border-teal-400/60 mt-4">
+                        <div class="font-mono text-[10px] uppercase tracking-wider text-teal-400 font-extrabold mb-1">
+                            Recommended Clinical Match • അനുയോജ്യമായ സേവനം
+                        </div>
+                        <div id="screenMatchEn" class="text-sm font-extrabold text-white"></div>
+                        <div id="screenMatchMl" class="font-malayalam text-xs text-slate-100"></div>
+                    </div>
+
+                    <div id="screenError" class="hidden text-xs text-rose-300 font-bold text-center pt-1">
+                        ദയവായി ഒരു ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക / Please select an option before proceeding.
+                    </div>
+
+                    <div class="pt-2">
+                        <button type="button" onclick="bookMatchedScreening()"
+                                class="magnetic-btn w-full py-3.5 px-6 rounded-full bg-teal-400 hover:bg-teal-500 text-navy-950 font-extrabold text-sm inline-flex items-center justify-center gap-2 shadow-lg shadow-teal-400/20 cursor-pointer">
+                            <i class="fab fa-whatsapp text-base"></i>
+                            <span>Book Clinical Consultation</span>
+                        </button>
+                    </div>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <div class="match-result-card" id="matchCard">
-                <div class="match-header"><i class="fas fa-sparkles"></i> Recommended Clinical Match • അനുയോജ്യമായ സേവനം</div>
-                <div class="match-title" id="matchTitle"></div>
-                <div class="match-malayalam" id="matchMalayalam"></div>
-            </div>
+    <!-- ===================================================================== -->
+    <!-- 10. DISCREET CHRISTMAS 2026 SNOW-GLOBE & FLOATING WHATSAPP BUTTONS    -->
+    <!-- ===================================================================== -->
+    <div class="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-40 flex flex-col items-center gap-3">
+        <!-- Discreet Christmas 2026 Snow-Globe -->
+        <button type="button" onclick="openXmasModal()" aria-label="Christmas 2026 Wishes" title="Merry Christmas 2026 & Happy New Year 2027"
+                class="w-12 h-12 rounded-full bg-navy-900 border border-amber-300/85 shadow-lg flex items-center justify-center animate-float-slow hover:scale-110 transition-transform cursor-pointer">
+            <svg viewBox="0 0 64 64" fill="none" class="w-8 h-8">
+                <polygon class="twinkle-star" points="32,7 34,12 39,12.5 35,16 36.5,21 32,18 27.5,21 29,16 25,12.5 30,12" fill="#FACC15" />
+                <path d="M32 17L20 31h24L32 17z" fill="#10B981" />
+                <path d="M32 26L16 43h32L32 26z" fill="#059669" />
+                <path d="M32 36L13 54h38L32 36z" fill="#047857" />
+                <rect x="29" y="54" width="6" height="5" rx="1" fill="#92400E" />
+                <circle cx="28" cy="28" r="1.6" fill="#FACC15" />
+                <circle cx="37" cy="38" r="1.8" fill="#F87171" />
+                <circle cx="25" cy="48" r="1.8" fill="#38BDF8" />
+            </svg>
+        </button>
 
-            <div class="quiz-validation-alert" id="quizAlert">
-                <i class="fas fa-exclamation-triangle"></i> ദയവായി ഒരു ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക / Please select an option before proceeding.
-            </div>
+        <!-- Official Clinic WhatsApp Button -->
+        <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+           class="w-13 h-13 p-3.5 rounded-full bg-[#25D366] text-white shadow-lg shadow-emerald-600/30 flex items-center justify-center text-2xl hover:scale-110 transition-transform">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
 
-            <button type="button" onclick="submitAssessment()" class="btn-primary-glow" style="width: 100%; justify-content: center; margin-top: 15px;">
-                Book Clinical Consultation <i class="fas fa-arrow-right"></i>
+    <!-- CHRISTMAS 2026 & NEW YEAR 2027 SNOWFALL GREETING MODAL -->
+    <div id="xmasModal" onclick="closeXmasModal()" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/85 backdrop-blur-md p-5">
+        <canvas id="snowCanvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+        <div onclick="event.stopPropagation()" class="relative z-10 max-w-md w-full rounded-3xl bg-navy-900 border border-amber-300/65 p-8 text-center text-white shadow-2xl">
+            <button type="button" onclick="closeXmasModal()" aria-label="Close"
+                    class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 flex items-center justify-center text-sm cursor-pointer">
+                &times;
             </button>
-        </div>
-    </div>
-</section>
-
-<!-- FLOATING WHATSAPP -->
-<a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20an%20appointment." class="wa-float" target="_blank" title="Chat on WhatsApp">
-    <i class="fab fa-whatsapp"></i>
-</a>
-
-<!-- BORDERLESS SMART REDIRECTION FOOTER -->
-<footer>
-    <div class="footer-grid">
-        <div class="footer-col">
-            <h4>Life Audiology & Speech Therapy Centre</h4>
-            <p>North Kerala's modern clinical center for diagnostic audiology, digital hearing device dispensing, and personalized pediatric & adult speech rehabilitation.</p>
-            
-            <div class="social-connector-row">
-                <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!" class="social-btn wa" target="_blank" title="Connect on WhatsApp">
-                    <i class="fab fa-whatsapp"></i>
-                </a>
-                <a href="https://www.instagram.com/lifeaudiology/" class="social-btn insta" target="_blank" title="Follow on Instagram">
-                    <i class="fab fa-instagram"></i>
-                </a>
+            <div class="inline-block px-3.5 py-1 rounded-full bg-amber-400/15 border border-amber-300/50 text-amber-300 font-mono text-[11px] font-bold tracking-widest uppercase mb-4">
+                Season's Greetings • 2026 – 2027
             </div>
-        </div>
-
-        <div class="footer-col">
-            <h4>Quick Links</h4>
-            <ul class="footer-links">
-                <li><a href="/">Home</a></li>
-                <li><a href="/services">Clinical Services</a></li>
-                <li><a href="/about">About Specialist</a></li>
-                <li><a href="/contact">Contact Clinic</a></li>
-            </ul>
-        </div>
-
-        <div class="footer-col">
-            <h4>Connect with Clinic</h4>
-            <p><i class="fas fa-map-marker-alt" style="color: var(--accent);"></i> Opp. Near Cee Yam Hospital, Vatakara, Kerala 673101</p>
-            
-            <div class="clean-contact-links">
-                <a href="tel:+918921015858" class="clean-contact-item" title="Click to Call Direct">
-                    <i class="fas fa-phone-alt"></i>
-                    <span>+91 8921015858</span>
-                </a>
-
-                <a href="mailto:lifeaudiologycenter@gmail.com" class="clean-contact-item" title="Click to Send Email">
-                    <i class="fas fa-envelope"></i>
-                    <span>lifeaudiologycenter@gmail.com</span>
-                </a>
-            </div>
-            
-            <p style="margin-top: 18px; color: var(--accent); font-size: 0.88rem;">
-                <i class="fas fa-clock"></i> MON - SAT: 9:30 AM - 6:00 PM
+            <h3 class="font-display font-extrabold text-3xl text-white mb-1">Merry Christmas &amp; Happy New Year 2027</h3>
+            <p class="font-malayalam text-xl font-bold text-amber-300 mb-4">
+                ഹൃദയം നിറഞ്ഞ ക്രിസ്മസ് &amp; പുതുവത്സരാശംസകൾ!
             </p>
+            <p class="text-slate-200 text-sm leading-relaxed mb-6 font-medium">
+                Wishing families across <strong class="text-white">Vatakara, Kozhikode, and Kannur</strong> a joyful season filled with clear conversations, warm togetherness, and lasting wellness.
+            </p>
+            <div class="pt-4 border-t border-white/15 text-xs font-bold text-teal-400">
+                Life Audiology &amp; Speech Therapy Centre • Vatakara
+            </div>
         </div>
     </div>
 
-    <div style="text-align: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; font-size: 0.85rem; color: #64748B;">
-        &copy; 2026 Life Audiology And Speech Therapy Centre. All Rights Reserved.
-    </div>
-</footer>
+    <!-- ===================================================================== -->
+    <!-- 11. MULTI-PAGE BORDERLESS EXECUTIVE FOOTER                            -->
+    <!-- ===================================================================== -->
+    <footer class="bg-navy-950 text-slate-200 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+                <!-- Brand & Regional Reach -->
+                <div class="md:col-span-5">
+                    <div class="font-display font-extrabold text-white text-lg tracking-tight mb-3">
+                        Life Audiology &amp; Speech Therapy Centre
+                    </div>
+                    <p class="text-sm text-slate-300 leading-relaxed mb-4 max-w-sm">
+                        15+ years of RCI-certified hearing diagnostics, digital hearing aid dispensing, and speech rehabilitation across 11 branches—now also available inside Ceeyam Hospital, Vatakara.
+                    </p>
+                    <div class="text-xs font-semibold text-slate-200 bg-white/8 border border-white/15 rounded-xl p-3.5 mb-5 max-w-sm">
+                        <span class="text-teal-400 font-bold block mb-1">Serving North Kerala Patients Across:</span>
+                        Vatakara • Vadakara • Kozhikode (Calicut) • Kannur • Thalassery • Payyannur
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!" target="_blank" rel="noopener" aria-label="WhatsApp"
+                           class="w-10 h-10 rounded-full bg-white/10 hover:bg-[#25D366] text-white flex items-center justify-center transition-colors">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.instagram.com/lifeaudiology/" target="_blank" rel="noopener" aria-label="Instagram"
+                           class="w-10 h-10 rounded-full bg-white/10 hover:bg-pink-600 text-white flex items-center justify-center transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
 
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>
-    AOS.init({ duration: 900, once: true });
+                <!-- Multi-Page Quick Links -->
+                <div class="md:col-span-3">
+                    <div class="text-xs font-extrabold uppercase tracking-widest text-teal-400 mb-4">Quick Links</div>
+                    <ul class="space-y-2.5 text-sm font-semibold">
+                        <li><a href="/" class="hover:text-teal-400 transition-colors">Home</a></li>
+                        <li><a href="/services" class="hover:text-teal-400 transition-colors">Clinical Services</a></li>
+                        <li><a href="/about" class="hover:text-teal-400 transition-colors">About Specialist</a></li>
+                        <li><a href="/contact" class="hover:text-teal-400 transition-colors">Contact Clinic</a></li>
+                    </ul>
+                </div>
 
-    // Mobile Navigation Toggle
-    const mobileMenu = document.getElementById('mobile-menu');
-    const navList = document.getElementById('nav-list');
-    mobileMenu.addEventListener('click', () => {
-        navList.style.display = navList.style.display === 'flex' ? 'none' : 'flex';
-        navList.style.flexDirection = 'column';
-        navList.style.position = 'absolute';
-        navList.style.top = '100%';
-        navList.style.left = '0';
-        navList.style.width = '100%';
-        navList.style.background = '#ffffff';
-        navList.style.padding = '20px';
-    });
+                <!-- Locations, Timings & Direct Contact -->
+                <div class="md:col-span-4">
+                    <div class="text-xs font-extrabold uppercase tracking-widest text-teal-400 mb-4">Connect with Clinic</div>
+                    <div class="space-y-3 text-sm">
+                        <p class="flex items-start gap-2.5 text-slate-200">
+                            <i class="fas fa-location-dot text-teal-400 mt-1"></i>
+                            <span>Opp. Near Cee Yam Hospital &amp; Inside Ceeyam Hospital, Vatakara, Kerala 673101</span>
+                        </p>
+                        <p>
+                            <a href="tel:+918921015858" class="inline-flex items-center gap-2.5 text-white font-extrabold hover:text-teal-400 transition-colors">
+                                <i class="fas fa-phone-alt text-teal-400"></i>
+                                <span>+91 89210 15858</span>
+                            </a>
+                        </p>
+                        <p>
+                            <a href="mailto:lifeaudiologycenter@gmail.com" class="inline-flex items-center gap-2.5 text-slate-200 hover:text-teal-400 transition-colors">
+                                <i class="fas fa-envelope text-teal-400"></i>
+                                <span>lifeaudiologycenter@gmail.com</span>
+                            </a>
+                        </p>
+                        <p class="text-xs text-slate-300 pt-1 font-semibold">
+                            <i class="fas fa-clock text-teal-400 mr-1.5"></i> MON - SAT: 9:30 AM - 6:00 PM (Closed Sundays)
+                        </p>
+                    </div>
+                </div>
+            </div>
 
-    // --- 3D HEARING AID LAB: MOUSE PARALLAX, SCROLL AUTO-EXPLODE & CLICK TOGGLE ---
-    const labStage = document.getElementById('labStage');
-    const device3D = document.getElementById('device3DContainer');
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-3 font-medium">
+                <span>&copy; 2026 Life Audiology And Speech Therapy Centre. All Rights Reserved.</span>
+                <span>Vatakara • Kozhikode • Kannur</span>
+            </div>
+        </div>
+    </footer>
 
-    if (labStage && device3D) {
-        labStage.addEventListener('mousemove', (e) => {
-            const rect = labStage.getBoundingClientRect();
-            const x = (e.clientX - rect.left) - (rect.width / 2);
-            const y = (e.clientY - rect.top) - (rect.height / 2);
-            const rotY = (x / (rect.width / 2)) * 22;
-            const rotX = -(y / (rect.height / 2)) * 22;
-            device3D.style.transform = `rotateY(${rotY}deg) rotateX(${rotX}deg)`;
+    <!-- ===================================================================== -->
+    <!-- 60FPS INTERACTIVE SCRIPTS                                             -->
+    <!-- ===================================================================== -->
+    <script>
+        // 1. Top Scroll-Progress Bar
+        const scrollProgressBar = document.getElementById('scrollProgressBar');
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY || document.documentElement.scrollTop;
+            const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+            if (scrollProgressBar) scrollProgressBar.style.width = pct + '%';
+        }, { passive: true });
+
+        // 2. Magnetic Hover Effect on Primary CTA Buttons
+        document.querySelectorAll('.magnetic-btn').forEach(btn => {
+            btn.addEventListener('mousemove', (e) => {
+                const rect = btn.getBoundingClientRect();
+                const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.22;
+                const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.22;
+                btn.style.transform = `translate(${dx}px, ${dy}px)`;
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = 'translate(0px, 0px)';
+            });
         });
 
-        labStage.addEventListener('mouseleave', () => {
-            device3D.style.transform = `rotateY(0deg) rotateX(0deg)`;
-        });
-    }
-
-    function toggleExplodedClick() {
-        if (device3D) {
-            device3D.classList.toggle('exploded');
+        // 3. Mobile & Tablet Multi-Page Drawer Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+            });
         }
-    }
 
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                device3D.classList.add('exploded');
+        // 4. Ambient Clinic Video Play/Pause Toggle
+        const clinicHeroVideo = document.getElementById('clinicHeroVideo');
+        const videoToggleIcon = document.getElementById('videoToggleIcon');
+        const videoToggleLabel = document.getElementById('videoToggleLabel');
+
+        function toggleClinicVideo() {
+            if (!clinicHeroVideo) return;
+            if (clinicHeroVideo.paused) {
+                clinicHeroVideo.play();
+                if (videoToggleIcon) videoToggleIcon.className = 'fas fa-pause text-teal-400';
+                if (videoToggleLabel) videoToggleLabel.textContent = 'AMBIENT CLINIC VIEW';
             } else {
-                device3D.classList.remove('exploded');
+                clinicHeroVideo.pause();
+                if (videoToggleIcon) videoToggleIcon.className = 'fas fa-play text-teal-400';
+                if (videoToggleLabel) videoToggleLabel.textContent = 'VIDEO PAUSED';
             }
-        });
-    }, { threshold: 0.45 });
-
-    if (labStage) {
-        observer.observe(labStage);
-    }
-
-    // Hero Slider Controller
-    const slides = document.querySelectorAll('.slider-container .slide');
-    let currentSlideIdx = 0;
-    let sliderTimer = null;
-
-    function showSlide(index) {
-        slides.forEach((slide, i) => {
-            if (i === index) {
-                slide.classList.add('active');
-            } else {
-                slide.classList.remove('active');
-            }
-        });
-        currentSlideIdx = index;
-    }
-
-    function advanceSlide() {
-        const nextIdx = (currentSlideIdx + 1) % slides.length;
-        showSlide(nextIdx);
-        clearTimeout(sliderTimer);
-        sliderTimer = setTimeout(advanceSlide, 5000);
-    }
-    sliderTimer = setTimeout(advanceSlide, 5000);
-
-    // Bilingual Self-Evaluation Quiz Engine
-    let selectedTestEn = "";
-    let selectedTestMl = "";
-
-    function handleOptionSelect(element, testEn, testMl) {
-        document.querySelectorAll('.quiz-option').forEach(opt => opt.classList.remove('active'));
-        
-        element.classList.add('active');
-        selectedTestEn = testEn;
-        selectedTestMl = testMl;
-
-        document.getElementById('quizAlert').style.display = 'none';
-
-        const matchCard = document.getElementById('matchCard');
-        document.getElementById('matchTitle').textContent = testEn;
-        document.getElementById('matchMalayalam').textContent = testMl;
-        matchCard.style.display = 'block';
-    }
-
-    function submitAssessment() {
-        if (!selectedTestEn) {
-            const alertBox = document.getElementById('quizAlert');
-            alertBox.style.display = 'block';
-            alertBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            return;
         }
 
-        const message = `Hello Life Audiology! I completed the Self-Screening evaluation on your Home page. My requirement matches with: *${selectedTestEn}* (${selectedTestMl}). Please schedule my consultation at your Vatakara center.`;
-        const waUrl = `https://wa.me/918921015858?text=${encodeURIComponent(message)}`;
-        window.open(waUrl, '_blank');
-    }
-</script>
+        // 5. Real-Time 60fps HTML5 Canvas: Acoustic Frequency Wave + Subtle Holiday Snowflakes
+        (function initHeroAcousticAndSnowCanvas() {
+            const canvas = document.getElementById('heroAcousticCanvas');
+            const hero = document.getElementById('heroSection');
+            if (!canvas || !hero) return;
+            const ctx = canvas.getContext('2d');
 
+            let width = 0, height = 0;
+            let pointerX = 0.5, pointerY = 0.5;
+            let smoothAmplitude = 1.0;
+            let targetAmplitude = 1.0;
+
+            function resize() {
+                width = canvas.width = hero.clientWidth;
+                height = canvas.height = hero.clientHeight;
+            }
+            window.addEventListener('resize', resize);
+            resize();
+
+            hero.addEventListener('mousemove', (e) => {
+                const rect = hero.getBoundingClientRect();
+                pointerX = (e.clientX - rect.left) / Math.max(rect.width, 1);
+                pointerY = (e.clientY - rect.top) / Math.max(rect.height, 1);
+                targetAmplitude = 1.7;
+            });
+            hero.addEventListener('mouseleave', () => {
+                targetAmplitude = 1.0;
+            });
+
+            const waves = [
+                { freq: 0.0085, speed: 0.03, amp: 26, color: 'rgba(0, 229, 195, 0.26)', width: 2.2 },
+                { freq: 0.014, speed: -0.022, amp: 18, color: 'rgba(56, 189, 248, 0.22)', width: 1.6 },
+                { freq: 0.021, speed: 0.038, amp: 13, color: 'rgba(255, 255, 255, 0.14)', width: 1.2 }
+            ];
+
+            // Subtle ambient snowfall particles in hero
+            const heroSnow = Array.from({ length: 34 }, () => ({
+                x: Math.random() * (width || 1200),
+                y: Math.random() * (height || 650),
+                r: Math.random() * 2.2 + 0.9,
+                vy: Math.random() * 0.65 + 0.25,
+                vx: Math.random() * 0.4 - 0.2,
+                alpha: Math.random() * 0.45 + 0.2
+            }));
+
+            let phase = 0;
+            function render() {
+                ctx.clearRect(0, 0, width, height);
+                smoothAmplitude += (targetAmplitude - smoothAmplitude) * 0.06;
+                phase += 1;
+
+                // Draw subtle ambient snowfall particles
+                for (const s of heroSnow) {
+                    ctx.beginPath();
+                    ctx.fillStyle = `rgba(255, 255, 255, ${s.alpha})`;
+                    ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                    ctx.fill();
+                    s.y += s.vy;
+                    s.x += s.vx + Math.sin(phase * 0.015 + s.r) * 0.15;
+                    if (s.y > height) {
+                        s.y = -4;
+                        s.x = Math.random() * width;
+                    }
+                }
+
+                // Draw interactive acoustic frequency wave ribbon
+                const baseY = height * (0.48 + (pointerY - 0.5) * 0.12);
+                waves.forEach((w, idx) => {
+                    ctx.beginPath();
+                    ctx.strokeStyle = w.color;
+                    ctx.lineWidth = w.width;
+
+                    for (let x = 0; x <= width; x += 6) {
+                        const normX = x / Math.max(width, 1);
+                        const distToCursor = Math.abs(normX - pointerX);
+                        const localBoost = Math.max(0, 1 - distToCursor * 2.4) * 24 * (smoothAmplitude - 0.8);
+                        const envelope = Math.sin(normX * Math.PI);
+                        const y = baseY + Math.sin(x * w.freq + phase * w.speed + idx) * (w.amp * smoothAmplitude + localBoost) * envelope;
+                        if (x === 0) ctx.moveTo(x, y);
+                        else ctx.lineTo(x, y);
+                    }
+                    ctx.stroke();
+                });
+
+                requestAnimationFrame(render);
+            }
+            render();
+        })();
+
+        // 6. Anatomically Sculpted 3D Original RIC Hearing Aid Engineering Lab (Three.js + OrbitControls)
+        let isExploded = false;
+        let toggleExplodeState;
+        let toggleAutoRotate;
+
+        (function initThreeSculptedRICLab() {
+            const container = document.getElementById('threeCanvasContainer');
+            if (!container || typeof THREE === 'undefined') return;
+
+            const scene = new THREE.Scene();
+            const camera = new THREE.PerspectiveCamera(38, container.clientWidth / container.clientHeight, 0.1, 100);
+            camera.position.set(0.4, 0.35, 6.2);
+
+            const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+            renderer.setSize(container.clientWidth, container.clientHeight);
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+            renderer.toneMapping = THREE.ACESFilmicToneMapping;
+            renderer.toneMappingExposure = 1.25;
+            container.appendChild(renderer.domElement);
+
+            // OrbitControls for 360° Rotation & Zoom
+            let controls = null;
+            if (typeof THREE.OrbitControls !== 'undefined') {
+                controls = new THREE.OrbitControls(camera, renderer.domElement);
+                controls.enableDamping = true;
+                controls.dampingFactor = 0.06;
+                controls.enablePan = false;
+                controls.minDistance = 3.5;
+                controls.maxDistance = 9.5;
+                controls.autoRotate = true;
+                controls.autoRotateSpeed = 1.4;
+            }
+
+            // Studio Three-Point PBR Lighting
+            scene.add(new THREE.AmbientLight(0xffffff, 0.85));
+
+            const keyLight = new THREE.DirectionalLight(0xffffff, 1.5);
+            keyLight.position.set(4, 6, 5);
+            scene.add(keyLight);
+
+            const warmChampagneLight = new THREE.PointLight(0xFDE68A, 1.8, 15);
+            warmChampagneLight.position.set(3, 2, 4);
+            scene.add(warmChampagneLight);
+
+            const tealRimLight = new THREE.PointLight(0x00E5C3, 2.2, 15);
+            tealRimLight.position.set(-4, 1.5, -2);
+            scene.add(tealRimLight);
+
+            const masterGroup = new THREE.Group();
+            scene.add(masterGroup);
+
+            // Precision Acoustic Orbital Rings
+            const ringOuter = new THREE.Mesh(
+                new THREE.RingGeometry(2.25, 2.275, 72),
+                new THREE.MeshBasicMaterial({ color: 0x00E5C3, side: THREE.DoubleSide, transparent: true, opacity: 0.25 })
+            );
+            ringOuter.rotation.x = Math.PI / 2.35;
+            masterGroup.add(ringOuter);
+
+            const ringInner = new THREE.Mesh(
+                new THREE.RingGeometry(1.75, 1.77, 64),
+                new THREE.MeshBasicMaterial({ color: 0x38BDF8, side: THREE.DoubleSide, transparent: true, opacity: 0.18 })
+            );
+            ringInner.rotation.x = Math.PI / 2.35;
+            masterGroup.add(ringInner);
+
+            // Sculpted RIC Hearing Aid Assembly
+            const deviceGroup = new THREE.Group();
+            deviceGroup.rotation.z = -0.18;
+            masterGroup.add(deviceGroup);
+
+            // PBR Materials
+            const pearlChampagneMat = new THREE.MeshPhysicalMaterial({
+                color: 0xEAE4DC,
+                metalness: 0.45,
+                roughness: 0.2,
+                clearcoat: 0.9,
+                clearcoatRoughness: 0.12
+            });
+            const brushedTitaniumMat = new THREE.MeshStandardMaterial({
+                color: 0x94A3B8,
+                metalness: 0.85,
+                roughness: 0.24
+            });
+            const goldContactMat = new THREE.MeshStandardMaterial({
+                color: 0xFBBF24,
+                metalness: 0.92,
+                roughness: 0.18
+            });
+
+            // 1. Ergonomic Curved BTE Chassis (Outer Pearl-Champagne Shell + Spine + Rocker Switch)
+            const shellGroup = new THREE.Group();
+
+            // Sculpted curved spine using TubeGeometry with tapered/organic feel
+            const bodyCurve = new THREE.CatmullRomCurve3([
+                new THREE.Vector3(0.22, 0.96, 0),
+                new THREE.Vector3(0.44, 0.56, 0),
+                new THREE.Vector3(0.54, 0.05, 0),
+                new THREE.Vector3(0.46, -0.48, 0),
+                new THREE.Vector3(0.26, -0.82, 0)
+            ]);
+            const sculptedBody = new THREE.Mesh(
+                new THREE.TubeGeometry(bodyCurve, 48, 0.34, 24, false),
+                pearlChampagneMat
+            );
+            sculptedBody.scale.set(0.86, 1.0, 0.68);
+
+            // Rounded Top & Bottom Ergonomic Caps
+            const topCap = new THREE.Mesh(new THREE.SphereGeometry(0.34, 28, 20), pearlChampagneMat);
+            topCap.position.set(0.22, 0.96, 0);
+            topCap.scale.set(0.86, 0.95, 0.68);
+
+            const bottomCap = new THREE.Mesh(new THREE.SphereGeometry(0.34, 28, 20), pearlChampagneMat);
+            bottomCap.position.set(0.26, -0.82, 0);
+            bottomCap.scale.set(0.86, 0.95, 0.68);
+
+            // Brushed Titanium Spine Trim & Tactile Volume Rocker Switch
+            const spineCurve = new THREE.CatmullRomCurve3([
+                new THREE.Vector3(0.32, 0.88, 0),
+                new THREE.Vector3(0.56, 0.52, 0),
+                new THREE.Vector3(0.67, 0.05, 0),
+                new THREE.Vector3(0.58, -0.45, 0),
+                new THREE.Vector3(0.36, -0.75, 0)
+            ]);
+            const spineTrim = new THREE.Mesh(
+                new THREE.TubeGeometry(spineCurve, 36, 0.065, 16, false),
+                brushedTitaniumMat
+            );
+
+            const volumeRocker = new THREE.Mesh(
+                new THREE.BoxGeometry(0.08, 0.38, 0.14),
+                brushedTitaniumMat
+            );
+            volumeRocker.position.set(0.68, 0.08, 0);
+            volumeRocker.rotation.z = -0.06;
+
+            shellGroup.add(sculptedBody, topCap, bottomCap, spineTrim, volumeRocker);
+            deviceGroup.add(shellGroup);
+
+            // 2. Neural DSP Microchip with Glowing Cyan & Gold Circuitry
+            const coreGroup = new THREE.Group();
+            const pcbBoard = new THREE.Mesh(
+                new THREE.BoxGeometry(0.26, 0.62, 0.16),
+                new THREE.MeshStandardMaterial({ color: 0x064E3B, metalness: 0.4, roughness: 0.3 })
+            );
+            pcbBoard.position.set(0.42, 0.16, 0);
+            pcbBoard.rotation.z = -0.1;
+
+            const neuralSilicon = new THREE.Mesh(
+                new THREE.BoxGeometry(0.28, 0.32, 0.19),
+                new THREE.MeshStandardMaterial({
+                    color: 0x00E5C3,
+                    emissive: 0x00E5C3,
+                    emissiveIntensity: 0.75,
+                    metalness: 0.35,
+                    roughness: 0.18
+                })
+            );
+            neuralSilicon.position.set(0.42, 0.22, 0);
+            neuralSilicon.rotation.z = -0.1;
+
+            const goldPin1 = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.04, 0.2), goldContactMat);
+            goldPin1.position.set(0.43, 0.02, 0);
+            goldPin1.rotation.z = -0.1;
+
+            coreGroup.add(pcbBoard, neuralSilicon, goldPin1);
+            deviceGroup.add(coreGroup);
+
+            // 3. Dual Directional Microphone Grilles with Glowing Cyan Acoustic LEDs
+            const micGroup = new THREE.Group();
+            const micHousingMat = new THREE.MeshStandardMaterial({ color: 0x1E293B, metalness: 0.75, roughness: 0.25 });
+            const micLedMat = new THREE.MeshStandardMaterial({
+                color: 0x00E5C3,
+                emissive: 0x00E5C3,
+                emissiveIntensity: 0.9
+            });
+
+            const frontMic = new THREE.Mesh(new THREE.CylinderGeometry(0.065, 0.065, 0.12, 20), micHousingMat);
+            frontMic.position.set(0.46, 0.68, 0);
+            frontMic.rotation.z = Math.PI / 2 - 0.35;
+
+            const frontLed = new THREE.Mesh(new THREE.SphereGeometry(0.032, 16, 16), micLedMat);
+            frontLed.position.set(0.51, 0.70, 0);
+
+            const rearMic = new THREE.Mesh(new THREE.CylinderGeometry(0.065, 0.065, 0.12, 20), micHousingMat);
+            rearMic.position.set(0.55, 0.42, 0);
+            rearMic.rotation.z = Math.PI / 2 - 0.2;
+
+            const rearLed = new THREE.Mesh(new THREE.SphereGeometry(0.032, 16, 16), micLedMat);
+            rearLed.position.set(0.60, 0.43, 0);
+
+            micGroup.add(frontMic, frontLed, rearMic, rearLed);
+            deviceGroup.add(micGroup);
+
+            // 4. Rechargeable Li-Ion Cell with Golden Charging Contacts
+            const batteryGroup = new THREE.Group();
+            const liIonCell = new THREE.Mesh(
+                new THREE.CylinderGeometry(0.15, 0.15, 0.44, 24),
+                new THREE.MeshStandardMaterial({ color: 0x334155, metalness: 0.82, roughness: 0.22 })
+            );
+            liIonCell.position.set(0.38, -0.48, 0);
+            liIonCell.rotation.z = 0.28;
+
+            const contactRing1 = new THREE.Mesh(new THREE.CylinderGeometry(0.155, 0.155, 0.05, 24), goldContactMat);
+            contactRing1.position.set(0.33, -0.64, 0);
+            contactRing1.rotation.z = 0.28;
+
+            const contactRing2 = new THREE.Mesh(new THREE.CylinderGeometry(0.155, 0.155, 0.05, 24), goldContactMat);
+            contactRing2.position.set(0.41, -0.36, 0);
+            contactRing2.rotation.z = 0.28;
+
+            batteryGroup.add(liIonCell, contactRing1, contactRing2);
+            deviceGroup.add(batteryGroup);
+
+            // 5. Ear-Hook Connector, Translucent Receiver Wire & Medical Silicone Ear Dome
+            const receiverGroup = new THREE.Group();
+
+            // Metallic Ear-Hook Collar at top of BTE
+            const earHookCollar = new THREE.Mesh(
+                new THREE.CylinderGeometry(0.075, 0.095, 0.22, 20),
+                brushedTitaniumMat
+            );
+            earHookCollar.position.set(0.14, 1.12, 0);
+            earHookCollar.rotation.z = 0.45;
+
+            // Smooth Anatomical Receiver Wire (CatmullRomCurve3)
+            const receiverWireCurve = new THREE.CatmullRomCurve3([
+                new THREE.Vector3(0.10, 1.18, 0),
+                new THREE.Vector3(-0.22, 1.38, 0.04),
+                new THREE.Vector3(-0.68, 1.05, 0.10),
+                new THREE.Vector3(-0.88, 0.35, 0.16),
+                new THREE.Vector3(-0.82, -0.32, 0.20),
+                new THREE.Vector3(-0.64, -0.68, 0.22)
+            ]);
+            const receiverWire = new THREE.Mesh(
+                new THREE.TubeGeometry(receiverWireCurve, 56, 0.028, 14, false),
+                new THREE.MeshPhysicalMaterial({
+                    color: 0xE2E8F0,
+                    transparent: true,
+                    opacity: 0.78,
+                    roughness: 0.15,
+                    clearcoat: 1.0
+                })
+            );
+
+            // Micro In-Canal Receiver Speaker Capsule
+            const receiverSpeaker = new THREE.Mesh(
+                new THREE.CylinderGeometry(0.08, 0.09, 0.22, 20),
+                brushedTitaniumMat
+            );
+            receiverSpeaker.position.set(-0.62, -0.71, 0.22);
+            receiverSpeaker.rotation.z = 0.72;
+
+            // Soft Medical-Grade Double-Flange Silicone Ear Dome
+            const siliconeMat = new THREE.MeshPhysicalMaterial({
+                color: 0xE0F2FE,
+                transparent: true,
+                opacity: 0.85,
+                roughness: 0.16,
+                metalness: 0.04,
+                clearcoat: 0.8
+            });
+            const outerDome = new THREE.Mesh(
+                new THREE.SphereGeometry(0.28, 32, 24, 0, Math.PI * 2, 0, Math.PI * 0.62),
+                siliconeMat
+            );
+            outerDome.position.set(-0.56, -0.77, 0.22);
+            outerDome.rotation.z = -2.42;
+
+            const innerDome = new THREE.Mesh(
+                new THREE.SphereGeometry(0.19, 28, 20, 0, Math.PI * 2, 0, Math.PI * 0.65),
+                siliconeMat
+            );
+            innerDome.position.set(-0.52, -0.81, 0.22);
+            innerDome.rotation.z = -2.42;
+
+            receiverGroup.add(earHookCollar, receiverWire, receiverSpeaker, outerDome, innerDome);
+            deviceGroup.add(receiverGroup);
+
+            // Smooth Lerp Target Positions for Exploded View
+            const targets = {
+                shell: new THREE.Vector3(0, 0, 0),
+                core: new THREE.Vector3(0, 0, 0),
+                mics: new THREE.Vector3(0, 0, 0),
+                battery: new THREE.Vector3(0, 0, 0),
+                receiver: new THREE.Vector3(0, 0, 0)
+            };
+
+            toggleExplodeState = function() {
+                isExploded = !isExploded;
+                const btnLabel = document.getElementById('explodeBtnLabel');
+                const btnIcon = document.getElementById('explodeBtnIcon');
+                const hud = document.getElementById('hudStateLabel');
+                const callouts = document.getElementById('explodedTelemetryHUD');
+
+                if (isExploded) {
+                    targets.shell.set(0.88, 0.24, -0.45);
+                    targets.core.set(-0.08, 0.18, 0.68);
+                    targets.mics.set(0.32, 0.62, 0.88);
+                    targets.battery.set(0.18, -0.58, 0.72);
+                    targets.receiver.set(-0.82, -0.34, 0.32);
+
+                    if (btnLabel) btnLabel.textContent = 'Reassemble Components';
+                    if (btnIcon) btnIcon.className = 'fas fa-compress-arrows-alt';
+                    if (hud) hud.textContent = 'STATE: EXPLODED INTERNAL ARCHITECTURE';
+                    if (callouts) {
+                        callouts.classList.remove('opacity-0');
+                        callouts.classList.add('opacity-100');
+                    }
+                } else {
+                    targets.shell.set(0, 0, 0);
+                    targets.core.set(0, 0, 0);
+                    targets.mics.set(0, 0, 0);
+                    targets.battery.set(0, 0, 0);
+                    targets.receiver.set(0, 0, 0);
+
+                    if (btnLabel) btnLabel.textContent = 'Explode Components';
+                    if (btnIcon) btnIcon.className = 'fas fa-expand-arrows-alt';
+                    if (hud) hud.textContent = 'STATE: ASSEMBLED ERGONOMIC CHASSIS';
+                    if (callouts) {
+                        callouts.classList.remove('opacity-100');
+                        callouts.classList.add('opacity-0');
+                    }
+                }
+            };
+
+            toggleAutoRotate = function() {
+                if (!controls) return;
+                controls.autoRotate = !controls.autoRotate;
+                const label = document.getElementById('rotateBtnLabel');
+                const icon = document.getElementById('rotateBtnIcon');
+                if (controls.autoRotate) {
+                    if (label) label.textContent = 'Turntable: ON';
+                    if (icon) icon.classList.add('fa-spin');
+                } else {
+                    if (label) label.textContent = 'Turntable: OFF';
+                    if (icon) icon.classList.remove('fa-spin');
+                }
+            };
+
+            window.addEventListener('resize', () => {
+                if (!container) return;
+                camera.aspect = container.clientWidth / container.clientHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(container.clientWidth, container.clientHeight);
+            });
+
+            let clockTime = 0;
+            function animate() {
+                requestAnimationFrame(animate);
+                clockTime += 0.025;
+
+                if (controls) controls.update();
+
+                // Gentle continuous floating hover & orbital ring rotation
+                deviceGroup.position.y = Math.sin(clockTime) * 0.08;
+                ringOuter.rotation.z += 0.004;
+                ringInner.rotation.z -= 0.006;
+
+                // Smooth 60fps lerp interpolation for exploded/assembled state
+                shellGroup.position.lerp(targets.shell, 0.085);
+                coreGroup.position.lerp(targets.core, 0.085);
+                micGroup.position.lerp(targets.mics, 0.085);
+                batteryGroup.position.lerp(targets.battery, 0.085);
+                receiverGroup.position.lerp(targets.receiver, 0.085);
+
+                renderer.render(scene, camera);
+            }
+            animate();
+        })();
+
+        // 7. Bilingual Self-Screening Logic
+        let selectedSymptomEn = '';
+        let selectedSymptomMl = '';
+
+        function selectSymptom(btn, enText, mlText) {
+            document.querySelectorAll('.symptom-btn').forEach(b => {
+                b.classList.remove('bg-teal-400/20', 'border-teal-400');
+                b.classList.add('bg-white/8', 'border-white/15');
+                const icon = b.querySelector('.check-icon');
+                if (icon) {
+                    icon.classList.remove('text-teal-400');
+                    icon.classList.add('text-slate-400');
+                }
+            });
+
+            btn.classList.remove('bg-white/8', 'border-white/15');
+            btn.classList.add('bg-teal-400/20', 'border-teal-400');
+            const activeIcon = btn.querySelector('.check-icon');
+            if (activeIcon) {
+                activeIcon.classList.remove('text-slate-400');
+                activeIcon.classList.add('text-teal-400');
+            }
+
+            selectedSymptomEn = enText;
+            selectedSymptomMl = mlText;
+
+            document.getElementById('screenError').classList.add('hidden');
+            document.getElementById('screenMatchEn').textContent = enText;
+            document.getElementById('screenMatchMl').textContent = mlText;
+            document.getElementById('screenMatchBox').classList.remove('hidden');
+        }
+
+        function bookMatchedScreening() {
+            if (!selectedSymptomEn) {
+                document.getElementById('screenError').classList.remove('hidden');
+                return;
+            }
+            const msg = `Hello Life Audiology! I completed the Self-Screening on your Home page. My requirement matches with: *${selectedSymptomEn}* (${selectedSymptomMl}). Please schedule my consultation at your Vatakara Main Center or Ceeyam Hospital desk.`;
+            window.open(`https://wa.me/918921015858?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+        }
+
+        // 8. Christmas 2026 & New Year 2027 Snowfall Greeting Modal
+        let snowRunning = false;
+        let flakes = [];
+        const snowCanvas = document.getElementById('snowCanvas');
+        const snowCtx = snowCanvas ? snowCanvas.getContext('2d') : null;
+
+        function resizeSnow() {
+            if (!snowCanvas) return;
+            snowCanvas.width = window.innerWidth;
+            snowCanvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeSnow);
+
+        function buildFlakes() {
+            flakes = Array.from({ length: 85 }, () => ({
+                x: Math.random() * window.innerWidth,
+                y: Math.random() * window.innerHeight,
+                r: Math.random() * 2.8 + 1.2,
+                vy: Math.random() * 1.4 + 0.65,
+                vx: Math.random() * 0.6 - 0.3
+            }));
+        }
+
+        function renderSnow() {
+            if (!snowRunning || !snowCtx) return;
+            snowCtx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
+            snowCtx.fillStyle = 'rgba(255, 255, 255, 0.88)';
+            snowCtx.beginPath();
+            for (const f of flakes) {
+                snowCtx.moveTo(f.x, f.y);
+                snowCtx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+                f.y += f.vy;
+                f.x += f.vx;
+                if (f.y > snowCanvas.height) {
+                    f.y = -6;
+                    f.x = Math.random() * snowCanvas.width;
+                }
+            }
+            snowCtx.fill();
+            requestAnimationFrame(renderSnow);
+        }
+
+        function openXmasModal() {
+            const modal = document.getElementById('xmasModal');
+            if (!modal) return;
+            resizeSnow();
+            buildFlakes();
+            snowRunning = true;
+            renderSnow();
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeXmasModal() {
+            const modal = document.getElementById('xmasModal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            snowRunning = false;
+        }
+    </script>
 </body>
 </html>

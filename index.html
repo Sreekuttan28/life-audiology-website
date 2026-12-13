@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Primary Local SEO Meta Tags (Vatakara, Kozhikode, Kannur) -->
-    <title>Life Audiology & Speech Therapy Centre | Vatakara | Now Also at Ceeyam Hospital</title>
-    <meta name="description" content="15+ years of trusted hearing & speech care in Vatakara, Kozhikode & Kannur—now also available inside Ceeyam Hospital, Vatakara (Mon–Sat). Authorized dispenser for Phonak, Oticon, Signia, GN ReSound & Rexton digital hearing aids.">
-    <meta name="keywords" content="Audiology Vatakara, Audiology Vadakara, Speech Therapy Vatakara, Ceeyam Hospital Audiology, Hearing Aid Center Kozhikode, Hearing Aid Center Kannur, Thalassery Audiology, Payyannur Hearing Aids, Phonak Vatakara, Oticon Kerala, Signia Hearing Aid, ReSound M&RIE, Rexton Hearing Aid">
+    <title>Life Audiology &amp; Speech Therapy Centre | Vatakara | Now Also at Ceeyam Hospital</title>
+    <meta name="description" content="15+ years of trusted hearing &amp; speech care in Vatakara, Kozhikode &amp; Kannur—now also available inside Ceeyam Hospital, Vatakara (Mon–Sat). Authorized dispenser for Phonak, Oticon, Signia, GN ReSound &amp; Rexton digital hearing aids.">
+    <meta name="keywords" content="Audiology Vatakara, Audiology Vadakara, Speech Therapy Vatakara, Ceeyam Hospital Audiology, Hearing Aid Center Kozhikode, Hearing Aid Center Kannur, Thalassery Audiology, Payyannur Hearing Aids, Phonak Vatakara, Oticon Kerala, Signia Hearing Aid, ReSound M&amp;RIE, Rexton Hearing Aid">
     <meta name="robots" content="index, follow">
     <meta name="geo.region" content="IN-KL">
     <meta name="geo.placename" content="Vatakara, Kozhikode, Kerala">
@@ -18,17 +18,16 @@
     <!-- Open Graph / WhatsApp / Social Preview Tags -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://lifeaudiologyvatakara.in/">
-    <meta property="og:title" content="Life Audiology & Speech Therapy Centre | Vatakara">
-    <meta property="og:description" content="15+ years of hearing & speech care in Vatakara—now also available inside Ceeyam Hospital (Mon–Sat). Computerized hearing tests, speech therapy & authorized hearing aid trials.">
+    <meta property="og:title" content="Life Audiology &amp; Speech Therapy Centre | Vatakara">
+    <meta property="og:description" content="15+ years of hearing &amp; speech care in Vatakara—now also available inside Ceeyam Hospital (Mon–Sat). Computerized hearing tests, speech therapy &amp; authorized hearing aid trials.">
     <meta property="og:image" content="https://lifeaudiologyvatakara.in/logo.png">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Life Audiology & Speech Therapy Centre Vatakara">
+    <meta name="twitter:title" content="Life Audiology &amp; Speech Therapy Centre Vatakara">
     <meta name="twitter:description" content="Computerized hearing tests, pediatric speech therapy, and authorized digital hearing aid trials in Vatakara.">
     <meta name="twitter:image" content="https://lifeaudiologyvatakara.in/logo.png">
 
-    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Google Typography -->
@@ -103,9 +102,9 @@
     }
     </script>
 
-    <!-- Three.js & OrbitControls for Original 3D RIC Hearing Aid Viewer -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- Non-Blocking Three.js & OrbitControls for 3D RIC Hearing Aid Viewer -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 
     <style>
         :root {
@@ -113,7 +112,7 @@
             --primary-dark: #061829;
             --accent: #00D4B2;
             --secondary: #0077B6;
-            --bg-glass: rgba(255, 255, 255, 0.94);
+            --bg-glass: rgba(255, 255, 255, 0.96);
             --text-dark: #1E293B;
             --text-muted: #64748B;
             --surface: #FFFFFF;
@@ -126,8 +125,10 @@
             scroll-behavior: smooth;
         }
 
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
+        html, body {
+            width: 100%;
+            min-height: 100vh;
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
             background: #F8FAFC;
             color: var(--text-dark);
             overflow-x: hidden;
@@ -154,7 +155,7 @@
             font-size: 0.8rem;
             overflow: hidden;
             width: 100%;
-            border-bottom: 1px solid rgba(0, 212, 178, 0.2);
+            border-bottom: 1px solid rgba(0, 212, 178, 0.25);
         }
 
         .ticker-wrap {
@@ -169,16 +170,16 @@
         }
 
         .ticker-item {
-            margin-right: 42px;
+            margin-right: 44px;
             font-weight: 500;
         }
 
         @keyframes tickerSlide {
-            0% { transform: translateX(100%); }
+            0% { transform: translateX(60%); }
             100% { transform: translateX(-100%); }
         }
 
-        /* --- UNCLUTTERED MULTI-PAGE NAVIGATION --- */
+        /* --- CLEAN MULTI-PAGE STICKY NAVIGATION --- */
         nav {
             position: sticky;
             top: 0;
@@ -200,10 +201,10 @@
             text-decoration: none;
         }
 
-        .nav-logo-img {
-            height: 36px;
-            width: auto;
-            object-fit: contain;
+        .nav-logo-icon {
+            width: 38px;
+            height: 38px;
+            flex-shrink: 0;
         }
 
         .logo-text {
@@ -218,14 +219,14 @@
         .logo-text span {
             color: var(--secondary);
             font-weight: 600;
-            font-size: 0.76rem;
+            font-size: 0.74rem;
             letter-spacing: 0.7px;
             display: block;
         }
 
         .nav-links {
             display: flex;
-            gap: 20px;
+            gap: 18px;
             align-items: center;
         }
 
@@ -233,7 +234,7 @@
             text-decoration: none;
             color: var(--text-dark);
             font-weight: 600;
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             transition: color 0.2s;
         }
 
@@ -244,10 +245,13 @@
         .btn-nav {
             background: var(--primary);
             color: #ffffff !important;
-            padding: 9px 20px;
+            padding: 9px 18px;
             border-radius: 50px;
-            font-size: 0.86rem !important;
+            font-size: 0.84rem !important;
             transition: all 0.25s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
         }
 
         .btn-nav:hover {
@@ -259,8 +263,8 @@
             display: none;
             background: #F1F5F9;
             border: 1px solid #E2E8F0;
-            width: 40px;
-            height: 40px;
+            width: 42px;
+            height: 42px;
             border-radius: 10px;
             align-items: center;
             justify-content: center;
@@ -269,11 +273,11 @@
             cursor: pointer;
         }
 
-        /* --- AUTOMATIC MEDICAL & SEASONAL HERO CAROUSEL (NO VIDEO BUTTON / NO MANUAL ARROWS) --- */
+        /* --- AUTOMATIC 3-SLIDE FULL-BLEED HERO CAROUSEL --- */
         .hero-carousel {
             position: relative;
             width: 100%;
-            min-height: 78vh;
+            min-height: 80vh;
             background: #061829;
             overflow: hidden;
             display: flex;
@@ -318,7 +322,7 @@
 
         .hero-inner {
             position: relative;
-            z-index: 3;
+            z-index: 4;
             max-width: 1240px;
             width: 100%;
             margin: 0 auto;
@@ -326,10 +330,10 @@
         }
 
         .hero-content-box {
-            max-width: 680px;
-            transform: translateY(18px);
+            max-width: 630px;
+            transform: translateY(16px);
             opacity: 0;
-            transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.15s, opacity 0.85s ease 0.15s;
+            transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.12s, opacity 0.85s ease 0.12s;
         }
 
         .hero-slide.active .hero-content-box {
@@ -343,24 +347,24 @@
             gap: 8px;
             background: rgba(255, 255, 255, 0.12);
             backdrop-filter: blur(8px);
-            border: 1px solid rgba(0, 212, 178, 0.5);
+            border: 1px solid rgba(0, 212, 178, 0.55);
             color: #FFFFFF;
             padding: 6px 16px;
             border-radius: 50px;
             font-size: 0.78rem;
             font-weight: 700;
-            margin-bottom: 18px;
+            margin-bottom: 16px;
             letter-spacing: 0.3px;
         }
 
         .hero-badge.festive {
             border-color: rgba(250, 204, 21, 0.75);
-            background: rgba(250, 204, 21, 0.14);
+            background: rgba(250, 204, 21, 0.16);
             color: #FDE047;
         }
 
         .hero-title {
-            font-size: clamp(1.85rem, 4.2vw, 3.25rem);
+            font-size: clamp(1.85rem, 4.1vw, 3.2rem);
             font-weight: 800;
             color: #FFFFFF;
             line-height: 1.18;
@@ -385,11 +389,11 @@
         }
 
         .hero-desc {
-            font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+            font-size: clamp(0.95rem, 1.5vw, 1.08rem);
             color: #E2E8F0;
             line-height: 1.65;
-            margin-bottom: 28px;
-            max-width: 580px;
+            margin-bottom: 26px;
+            max-width: 540px;
         }
 
         .btn-primary-glow {
@@ -414,12 +418,12 @@
             box-shadow: 0 14px 30px rgba(0, 212, 178, 0.5);
         }
 
-        /* Subtle Automatic Slide Progress Indicators (Non-Interactive Visual Bar) */
+        /* Automatic Slide Progress Indicators */
         .hero-progress-indicators {
             position: absolute;
             bottom: 24px;
             left: 6%;
-            z-index: 4;
+            z-index: 5;
             display: flex;
             gap: 8px;
         }
@@ -443,7 +447,90 @@
             transition: width 5.5s linear;
         }
 
-        /* --- STATS STRIP --- */
+        /* ============================================================ */
+        /* --- ECHO MASCOT PROMOTIONAL POP-UP IN HERO SLIDESHOW --- */
+        /* ============================================================ */
+        .echo-mascot-stage {
+            position: absolute;
+            right: 5%;
+            bottom: 22px;
+            z-index: 6;
+            width: 280px;
+            cursor: pointer;
+            transform-origin: bottom center;
+            animation: echoPopEntrance 1s cubic-bezier(0.34, 1.56, 0.64, 1) 0.5s both;
+            transition: transform 0.25s ease;
+        }
+
+        .echo-mascot-stage:hover {
+            transform: translateY(-6px) scale(1.03);
+        }
+
+        @keyframes echoPopEntrance {
+            0% {
+                opacity: 0;
+                transform: translateY(80px) scale(0.7);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .echo-float-body {
+            animation: echoGentleBob 3.4s ease-in-out infinite alternate;
+            transform-origin: center bottom;
+        }
+
+        @keyframes echoGentleBob {
+            0% { transform: translateY(0px) rotate(-1deg); }
+            100% { transform: translateY(-7px) rotate(1.2deg); }
+        }
+
+        .echo-wave-pulse {
+            animation: echoWaveBlink 1.8s ease-in-out infinite alternate;
+        }
+
+        @keyframes echoWaveBlink {
+            0% { opacity: 0.35; }
+            100% { opacity: 1; }
+        }
+
+        .echo-eye-blink {
+            transform-origin: center;
+            animation: echoBlink 4.2s infinite;
+        }
+
+        @keyframes echoBlink {
+            0%, 92%, 100% { transform: scaleY(1); }
+            95% { transform: scaleY(0.1); }
+        }
+
+        .echo-close-x {
+            position: absolute;
+            top: 6px;
+            right: 6px;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: rgba(6, 24, 41, 0.88);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            color: #FFFFFF;
+            font-size: 0.85rem;
+            line-height: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 7;
+            transition: background 0.2s;
+        }
+
+        .echo-close-x:hover {
+            background: #EF4444;
+        }
+
+        /* --- 4-COLUMN STATS STRIP --- */
         .stats-strip {
             background: var(--primary);
             color: #ffffff;
@@ -716,13 +803,24 @@
             padding: 5px 11px;
             border-radius: 8px;
             pointer-events: none;
-            transition: opacity 0.4s ease, transform 0.4s ease;
+            z-index: 2;
         }
 
         .hud-1 { top: 16px; left: 16px; }
         .hud-2 { top: 16px; right: 16px; }
         .hud-3 { bottom: 16px; left: 16px; }
         .hud-4 { bottom: 16px; right: 16px; color: var(--accent); }
+
+        .fallback-3d-box {
+            display: none;
+            width: 100%;
+            height: 100%;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 24px;
+            text-align: center;
+        }
 
         /* --- STANDARD SECTION WRAP --- */
         .section-wrap {
@@ -841,22 +939,21 @@
 
         .home-brand-thumb {
             width: 100%;
-            height: 125px;
+            height: 118px;
             border-radius: 14px;
             overflow: hidden;
-            background: #F8FAFC;
+            background: linear-gradient(135deg, #F8FAFC 0%, #EFF6FF 100%);
             display: flex;
             align-items: center;
             justify-content: center;
             margin-bottom: 14px;
             border: 1px solid #E2E8F0;
+            padding: 12px;
         }
 
-        .home-brand-thumb img {
+        .home-brand-thumb svg {
             width: 100%;
             height: 100%;
-            object-fit: contain;
-            padding: 10px;
         }
 
         .home-brand-badge {
@@ -1003,7 +1100,7 @@
             text-align: center;
         }
 
-        /* --- COMPACT FLOATING CORNER BUTTONS (NO OVERLAP ON MOBILE) --- */
+        /* --- COMPACT FLOATING CORNER STACK (CHRISTMAS SNOW-GLOBE + WHATSAPP) --- */
         .floating-stack {
             position: fixed;
             bottom: 18px;
@@ -1226,12 +1323,17 @@
             }
         }
 
+        @media (max-width: 768px) {
+            .echo-mascot-stage {
+                width: 190px;
+                right: 3.5%;
+                bottom: 14px;
+            }
+        }
+
         @media (max-width: 640px) {
             nav {
                 padding: 10px 4%;
-            }
-            .nav-logo-img {
-                height: 30px;
             }
             .logo-text {
                 font-size: 0.9rem;
@@ -1240,10 +1342,10 @@
                 font-size: 0.66rem;
             }
             .hero-carousel {
-                min-height: 72vh;
+                min-height: 75vh;
             }
             .hero-inner {
-                padding: 45px 5%;
+                padding: 45px 5% 160px 5%;
             }
             .stats-strip {
                 grid-template-columns: repeat(2, 1fr);
@@ -1265,22 +1367,25 @@
 
 <div class="scroll-progress-bar" id="scrollProgress"></div>
 
-<!-- TOP TICKER ANNOUNCEMENT -->
+<!-- 1. TOP TICKER ANNOUNCEMENT -->
 <div class="top-announcement-bar">
     <div class="ticker-wrap">
         <div class="ticker">
             <span class="ticker-item">🎄 Season's Greetings: Merry Christmas 2026 &amp; Happy New Year 2027 from Life Audiology Vatakara!</span>
-            <span class="ticker-item">🏥 15+ Years Legacy — Now Also Available Inside Ceeyam Hospital, Vatakara (Mon–Sat)</span>
+            <span class="ticker-item">🏥 15+ Years Legacy — Now Also Inside Ceeyam Hospital, Vatakara (Mon–Sat)</span>
             <span class="ticker-item">📍 Serving Vatakara, Kozhikode &amp; Kannur • 📞 +91 89210 15858</span>
             <span class="ticker-item">📢 Authorized Dispenser: Phonak • Oticon • Signia • ReSound • Rexton</span>
         </div>
     </div>
 </div>
 
-<!-- MULTI-PAGE NAVIGATION (CLEAN MOBILE HEADER WITHOUT CROWDED BUTTON) -->
+<!-- 2. MULTI-PAGE STICKY NAVIGATION -->
 <nav>
     <a href="/" class="nav-logo">
-        <img src="logo.png" alt="Life Audiology Logo" class="nav-logo-img" onerror="this.onerror=null; this.src='assets/images/logo.png';">
+        <svg class="nav-logo-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="44" height="44" rx="12" fill="#0A2540" />
+            <path d="M13 22 V22 M17.5 15 V29 M22 11 V33 M26.5 15 V29 M31 19 V25" stroke="#00D4B2" stroke-width="3" stroke-linecap="round" />
+        </svg>
         <div class="logo-text">
             Life Audiology &amp;
             <span>Speech Therapy</span>
@@ -1295,40 +1400,41 @@
         <a href="/" class="active">Home</a>
         <a href="#hospital-update">Ceeyam Hospital</a>
         <a href="/services">Clinical Services</a>
-        <a href="/#brands-overview">Hearing Aid Brands</a>
-        <a href="/#cinematic-lab">3D Device Lab</a>
+        <a href="#brands-overview">Hearing Aid Brands</a>
+        <a href="#cinematic-lab">3D Device Lab</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
-        <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20an%20appointment." class="btn-nav" target="_blank">
+        <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20an%20appointment." class="btn-nav" target="_blank" rel="noopener">
             <i class="fas fa-calendar-check"></i> Book Consultation
         </a>
     </div>
 </nav>
 
-<!-- AUTOMATIC MEDICAL & SEASONAL HERO CAROUSEL (NO VIDEO BUTTON / NO MANUAL ARROWS) -->
-<!-- AUTOMATIC MEDICAL & SEASONAL HERO CAROUSEL (AUDIOLOGY & SPEECH THERAPY IMAGERY) -->
+<!-- 3 & 4. AUTOMATIC 3-SLIDE HERO CAROUSEL WITH AMBIENT SNOW & ECHO MASCOT -->
 <section class="hero-carousel" id="heroCarousel">
-    <!-- SLIDE 1 (FIRST): CHRISTMAS 2026 & HAPPY NEW YEAR 2027 WISHES (HEARING & FAMILY CONNECTION) -->
+    <!-- Subtle Non-Blocking Falling Snow Canvas -->
     <canvas id="heroSnowCanvas" style="position: absolute; inset: 0; width: 100%; height: 100%; z-index: 3; pointer-events: none;"></canvas>
+
+    <!-- SLIDE 1 (FIRST): CHRISTMAS 2026 & HAPPY NEW YEAR 2027 WISHES -->
     <div class="hero-slide active">
-        <div class="hero-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1590611936760-eeb9bc593018?auto=format&fit=crop&q=80&w=1600');"></div>
-        <div class="hero-slide-scrim"></div>
+        <div class="hero-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&q=85&w=1600');"></div>
+        <div class="hero-slide-scrim" style="background: linear-gradient(95deg, rgba(6, 24, 41, 0.94) 0%, rgba(15, 23, 42, 0.80) 52%, rgba(120, 53, 15, 0.34) 100%);"></div>
         <div class="hero-inner">
             <div class="hero-content-box">
                 <div class="hero-badge festive">
-                    <i class="fas fa-sparkles"></i> Season's Greetings • 2026 – 2027
+                    <i class="fas fa-holly-berry"></i> Season's Greetings • 2026 – 2027
                 </div>
                 <h1 class="hero-title">Merry Christmas &amp; <span class="gold">Happy New Year 2027</span></h1>
                 <div class="hero-malayalam-sub">ഹൃദയം നിറഞ്ഞ ക്രിസ്മസ് &amp; പുതുവത്സരാശംസകൾ!</div>
-                <p class="hero-desc">Wishing families across Vatakara, Kozhikode, and Kannur a year filled with clear conversations, joyful sounds, and lasting wellness.</p>
-                <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20Season's%20Greetings.%20I%20would%20like%20to%20book%20a%20consultation." class="btn-primary-glow" target="_blank">
+                <p class="hero-desc">Wishing families across Vatakara, Kozhikode, and Kannur a cozy holiday season filled with clear conversations, joyful laughter, and lasting wellness.</p>
+                <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20Season's%20Greetings.%20I%20would%20like%20to%20book%20a%20consultation." class="btn-primary-glow" target="_blank" rel="noopener">
                     <i class="fab fa-whatsapp"></i> Book Consultation
                 </a>
             </div>
         </div>
     </div>
 
-    <!-- SLIDE 2: CEEYAM HOSPITAL VATAKARA EXPANSION & DIAGNOSTIC AUDIOLOGY -->
+    <!-- SLIDE 2: CEEYAM HOSPITAL VATAKARA EXPANSION -->
     <div class="hero-slide">
         <div class="hero-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=1600');"></div>
         <div class="hero-slide-scrim"></div>
@@ -1340,14 +1446,14 @@
                 <h1 class="hero-title">Now Also Inside <span>Ceeyam Hospital, Vatakara</span></h1>
                 <div class="hero-malayalam-sub">കേൾവി പരിശോധനയും സ്പീച്ച് തെറാപ്പിയും ഇനി സീയം ഹോസ്പിറ്റലിലും</div>
                 <p class="hero-desc">Computerized hearing evaluations, digital hearing aids, and speech therapy available Monday to Saturday alongside our main Vatakara center.</p>
-                <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20an%20appointment%20at%20Ceeyam%20Hospital." class="btn-primary-glow" target="_blank">
+                <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20an%20appointment%20at%20Ceeyam%20Hospital." class="btn-primary-glow" target="_blank" rel="noopener">
                     <i class="fas fa-calendar-check"></i> Book Hospital Visit
                 </a>
             </div>
         </div>
     </div>
 
-    <!-- SLIDE 3: PEDIATRIC & ADULT SPEECH THERAPY / HEARING REHABILITATION -->
+    <!-- SLIDE 3: PRECISION HEARING & SPEECH REHABILITATION -->
     <div class="hero-slide">
         <div class="hero-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1581056771107-24ca5f033842?auto=format&fit=crop&q=80&w=1600');"></div>
         <div class="hero-slide-scrim"></div>
@@ -1372,9 +1478,111 @@
         <div class="progress-pill"><div class="progress-pill-fill"></div></div>
         <div class="progress-pill"><div class="progress-pill-fill"></div></div>
     </div>
+
+    <!-- CUSTOM "ECHO" MASCOT PROMOTIONAL POP-UP -->
+    <div class="echo-mascot-stage" id="echoMascotPromo" onclick="window.location.href='#hospital-update'" title="Tap to view our Ceeyam Hospital Vatakara update">
+        <button type="button" class="echo-close-x" onclick="event.stopPropagation(); document.getElementById('echoMascotPromo').style.display='none';" aria-label="Close Announcement">&times;</button>
+
+        <svg class="echo-float-body" viewBox="0 0 320 295" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: auto; display: block; filter: drop-shadow(0 16px 30px rgba(6, 24, 41, 0.52));">
+            <defs>
+                <linearGradient id="sageSuitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#84B8A8" />
+                    <stop offset="100%" stop-color="#528A7A" />
+                </linearGradient>
+                <linearGradient id="peachSkinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#FFD4B2" />
+                    <stop offset="100%" stop-color="#F29F75" />
+                </linearGradient>
+                <linearGradient id="icyHeadphoneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#E0F7FA" />
+                    <stop offset="100%" stop-color="#67E8F9" />
+                </linearGradient>
+                <linearGradient id="boardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#FFFFFF" />
+                    <stop offset="100%" stop-color="#F8FAFC" />
+                </linearGradient>
+                <pattern id="speakerMesh" x="0" y="0" width="5" height="5" patternUnits="userSpaceOnUse">
+                    <circle cx="2.5" cy="2.5" r="1.1" fill="#2D5247" opacity="0.55" />
+                </pattern>
+            </defs>
+
+            <!-- Ambient Acoustic Ripple -->
+            <path class="echo-wave-pulse" d="M118 26 C135 12, 185 12, 202 26" stroke="#67E8F9" stroke-width="2.5" stroke-linecap="round" fill="none" />
+
+            <!-- Over-Ear Headphone Arch Band -->
+            <path d="M114 82 C114 42, 206 42, 206 82" stroke="url(#icyHeadphoneGrad)" stroke-width="8" stroke-linecap="round" fill="none" />
+
+            <!-- Sage-Green Hood & Curled Sprout-Leaf Hair Crest -->
+            <circle cx="160" cy="84" r="38" fill="url(#sageSuitGrad)" stroke="#1E3A34" stroke-width="2.2" />
+            <!-- Sprout Leaf (Top Left of Crest) -->
+            <path d="M146 50 C132 36, 128 22, 132 14 C144 18, 154 30, 154 46 Z" fill="url(#peachSkinGrad)" stroke="#1E3A34" stroke-width="2" stroke-linejoin="round" />
+            <path d="M134 18 Q144 32 151 45" stroke="#C26D47" stroke-width="1.5" stroke-linecap="round" fill="none" />
+            <!-- Curled Swirl Crest -->
+            <path d="M148 52 C152 26, 188 24, 192 50 C194 64, 178 70, 166 64 C158 60, 162 48, 172 49" fill="url(#sageSuitGrad)" stroke="#1E3A34" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M168 34 C184 34, 188 52, 176 60 C168 65, 156 62, 152 56" fill="url(#peachSkinGrad)" />
+
+            <!-- Warm Peach Face -->
+            <ellipse cx="160" cy="88" rx="28" ry="25" fill="url(#peachSkinGrad)" stroke="#1E3A34" stroke-width="2" />
+            <path d="M145 76 Q150 73 154 76" stroke="#3B2314" stroke-width="2.2" stroke-linecap="round" fill="none" />
+            <path d="M166 76 Q170 73 175 76" stroke="#3B2314" stroke-width="2.2" stroke-linecap="round" fill="none" />
+            <g class="echo-eye-blink">
+                <circle cx="150" cy="85" r="4.5" fill="#1E1B18" />
+                <circle cx="170" cy="85" r="4.5" fill="#1E1B18" />
+                <circle cx="151.5" cy="83.5" r="1.6" fill="#FFFFFF" />
+                <circle cx="171.5" cy="83.5" r="1.6" fill="#FFFFFF" />
+            </g>
+            <ellipse cx="141" cy="92" rx="4" ry="2.2" fill="#F47261" opacity="0.45" />
+            <ellipse cx="179" cy="92" rx="4" ry="2.2" fill="#F47261" opacity="0.45" />
+            <path d="M153 95 Q160 101 167 95" stroke="#3B2314" stroke-width="2.2" stroke-linecap="round" fill="none" />
+
+            <!-- Glowing Icy-Cyan Over-Ear Headphone Cups -->
+            <rect x="113" y="72" width="13" height="28" rx="6.5" fill="url(#icyHeadphoneGrad)" stroke="#0E7490" stroke-width="2" />
+            <circle cx="119.5" cy="86" r="3.5" fill="#22D3EE" />
+            <rect x="194" y="72" width="13" height="28" rx="6.5" fill="url(#icyHeadphoneGrad)" stroke="#0E7490" stroke-width="2" />
+            <circle cx="200.5" cy="86" r="3.5" fill="#22D3EE" />
+
+            <!-- Echo's Upper Torso & Speaker-Mesh Chest Grille -->
+            <path d="M134 114 C134 108, 186 108, 186 114 L190 140 L130 140 Z" fill="url(#sageSuitGrad)" stroke="#1E3A34" stroke-width="2" />
+            <ellipse cx="160" cy="126" rx="14" ry="10" fill="url(#speakerMesh)" />
+
+            <!-- Wide Promotional Signboard Held by Echo (Generous Internal Padding) -->
+            <rect x="12" y="138" width="296" height="142" rx="22" fill="url(#boardGrad)" stroke="#00D4B2" stroke-width="3.5" />
+            <rect x="20" y="146" width="280" height="126" rx="16" fill="none" stroke="#E2E8F0" stroke-width="1" />
+
+            <!-- Top Ribbon Tag -->
+            <rect x="62" y="125" width="196" height="24" rx="12" fill="#0A2540" stroke="#FDE047" stroke-width="1.8" />
+            <text x="160" y="141" text-anchor="middle" fill="#FDE047" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="800" letter-spacing="0.6">
+                ✨ BIG UPDATE • VATAKARA
+            </text>
+
+            <!-- Board Main Announcement Text (Well Contained Inside 296px Card) -->
+            <text x="160" y="174" text-anchor="middle" fill="#0A2540" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">
+                Now Also Inside
+            </text>
+            <text x="160" y="198" text-anchor="middle" fill="#0077B6" font-family="Plus Jakarta Sans, sans-serif" font-size="17.5" font-weight="800">
+                Ceeyam Hospital!
+            </text>
+            <text x="160" y="221" text-anchor="middle" fill="#065F46" font-family="Baloo Chettan 2, sans-serif" font-size="12.5" font-weight="700">
+                ഇനി സീയം ഹോസ്പിറ്റലിലും
+            </text>
+
+            <!-- Bottom Action Pill Inside Board -->
+            <rect x="52" y="236" width="216" height="27" rx="13.5" fill="#E0F2FE" />
+            <text x="160" y="254" text-anchor="middle" fill="#0A2540" font-family="Plus Jakarta Sans, sans-serif" font-size="10.8" font-weight="800">
+                Mon–Sat • Tap for Details &rarr;
+            </text>
+
+            <!-- Echo's Warm Peach Arms & Hands Gripping Top Edges of Signboard -->
+            <path d="M130 120 Q92 122 56 138" stroke="#E88D67" stroke-width="11" stroke-linecap="round" fill="none" />
+            <circle cx="54" cy="139" r="9.5" fill="url(#peachSkinGrad)" stroke="#1E3A34" stroke-width="2" />
+
+            <path d="M190 120 Q228 122 264 138" stroke="#E88D67" stroke-width="11" stroke-linecap="round" fill="none" />
+            <circle cx="266" cy="139" r="9.5" fill="url(#peachSkinGrad)" stroke="#1E3A34" stroke-width="2" />
+        </svg>
+    </div>
 </section>
-    
-<!-- STATS STRIP -->
+
+<!-- 5. 4-COLUMN STATS STRIP -->
 <div class="stats-strip">
     <div class="stat-box"><h3>15+ Yrs</h3><p>Clinical Experience</p></div>
     <div class="stat-box"><h3>11th</h3><p>Expanding Center Branch</p></div>
@@ -1382,7 +1590,7 @@
     <div class="stat-box"><h3>Mon–Sat</h3><p>At Ceeyam Hospital</p></div>
 </div>
 
-<!-- 15+ YEARS LEGACY & CEEYAM HOSPITAL VATAKARA SHOWCASE -->
+<!-- 6. 15+ YEARS LEGACY & CEEYAM HOSPITAL VATAKARA SHOWCASE -->
 <section class="hospital-section" id="hospital-update">
     <div class="hospital-grid">
         <div>
@@ -1408,7 +1616,7 @@
                 <span class="service-tag-pill">🗣️ Speech Therapy (സ്പീച്ച് തെറാപ്പി)</span>
             </div>
 
-            <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20an%20appointment%20at%20Ceeyam%20Hospital%2C%20Vatakara." class="inline-cta-link" target="_blank">
+            <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20an%20appointment%20at%20Ceeyam%20Hospital%2C%20Vatakara." class="inline-cta-link" target="_blank" rel="noopener">
                 Schedule a Ceeyam Hospital Appointment (+91 89210 15858) &rarr;
             </a>
         </div>
@@ -1461,7 +1669,7 @@
     </div>
 </section>
 
-<!-- ORIGINAL 3D RIC HEARING AID ENGINEERING LAB -->
+<!-- 7. INTERACTIVE 360-DEGREE 3D RIC HEARING AID ENGINEERING LAB -->
 <section class="lab-section" id="cinematic-lab">
     <div class="lab-grid">
         <div>
@@ -1486,11 +1694,22 @@
             <div class="hud-tag hud-2">Dual Beamforming Mics</div>
             <div class="hud-tag hud-3">Neural DSP Sound Core</div>
             <div class="hud-tag hud-4">360° Interactive View</div>
+
+            <!-- Graceful Fallback Schematic if WebGL / CDN is Blocked -->
+            <div class="fallback-3d-box" id="ricFallbackBox">
+                <svg viewBox="0 0 260 180" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 220px; height: auto;">
+                    <path d="M165 40 C195 65, 195 115, 165 140" stroke="#E2E8F0" stroke-width="24" stroke-linecap="round" />
+                    <path d="M165 40 C130 25, 95 45, 75 95" stroke="#38BDF8" stroke-width="5" stroke-linecap="round" />
+                    <ellipse cx="70" cy="105" rx="18" ry="13" fill="#00D4B2" />
+                    <rect x="172" y="65" width="10" height="50" rx="5" fill="#00D4B2" />
+                </svg>
+                <p style="color: #CBD5E1; font-size: 0.85rem; margin-top: 10px;">Receiver-In-Canal (RIC) Acoustic Architecture</p>
+            </div>
         </div>
     </div>
 </section>
 
-<!-- CLINICAL SERVICES SECTION -->
+<!-- 8A. CLINICAL SERVICES BENTO GRID -->
 <section class="section-wrap" id="services">
     <div class="section-header">
         <span class="section-tag">Clinical Excellence</span>
@@ -1527,7 +1746,7 @@
     </div>
 </section>
 
-<!-- AUTHORIZED GLOBAL HEARING AID BRANDS OVERVIEW -->
+<!-- 8B. AUTHORIZED GLOBAL HEARING AID BRANDS (WITH INLINE SVG PRODUCT CARDS) -->
 <section class="section-wrap" id="brands-overview" style="background: #ffffff; border-radius: 28px; margin: 20px auto; box-shadow: 0 10px 35px rgba(0,0,0,0.03);">
     <div class="section-header">
         <span class="section-tag">Authorized Global Partners</span>
@@ -1540,7 +1759,12 @@
         <div class="home-brand-card">
             <div>
                 <div class="home-brand-thumb">
-                    <img src="assets/images/Phonak.png" alt="Phonak Hearing Aids Vatakara" loading="lazy" onerror="this.onerror=null; this.src='Phonak.png';">
+                    <svg viewBox="0 0 220 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="44" cy="48" r="22" fill="#00A651" opacity="0.15" />
+                        <path d="M36 48 A8 8 0 1 1 52 48" stroke="#00A651" stroke-width="3.5" stroke-linecap="round" />
+                        <circle cx="44" cy="48" r="3" fill="#00A651" />
+                        <text x="132" y="54" font-family="Outfit, sans-serif" font-size="24" font-weight="800" fill="#0A2540" text-anchor="middle" letter-spacing="1.5">PHONAK</text>
+                    </svg>
                 </div>
                 <span class="home-brand-badge">Universal Bluetooth</span>
                 <h4>Phonak</h4>
@@ -1553,7 +1777,11 @@
         <div class="home-brand-card">
             <div>
                 <div class="home-brand-thumb">
-                    <img src="assets/images/oticon.png" alt="Oticon Hearing Aids Vatakara" loading="lazy" onerror="this.onerror=null; this.src='oticon.png';">
+                    <svg viewBox="0 0 220 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="44" cy="48" r="18" stroke="#C8102E" stroke-width="3.5" />
+                        <circle cx="44" cy="48" r="7" fill="#C8102E" />
+                        <text x="132" y="54" font-family="Outfit, sans-serif" font-size="24" font-weight="800" fill="#0A2540" text-anchor="middle" letter-spacing="1.5">OTICON</text>
+                    </svg>
                 </div>
                 <span class="home-brand-badge">BrainHearing™ AI</span>
                 <h4>Oticon</h4>
@@ -1566,7 +1794,10 @@
         <div class="home-brand-card">
             <div>
                 <div class="home-brand-thumb">
-                    <img src="assets/images/signia.png" alt="Signia Hearing Aids Vatakara" loading="lazy" onerror="this.onerror=null; this.src='signia.png';">
+                    <svg viewBox="0 0 220 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M34 38 C46 32, 54 44, 42 50 C30 56, 38 68, 52 60" stroke="#E11D48" stroke-width="4" stroke-linecap="round" />
+                        <text x="132" y="54" font-family="Outfit, sans-serif" font-size="24" font-weight="800" fill="#0A2540" text-anchor="middle" letter-spacing="1.5">SIGNIA</text>
+                    </svg>
                 </div>
                 <span class="home-brand-badge">Own Voice Processing</span>
                 <h4>Signia</h4>
@@ -1579,7 +1810,11 @@
         <div class="home-brand-card">
             <div>
                 <div class="home-brand-thumb">
-                    <img src="assets/images/resound.png" alt="GN ReSound Hearing Aids Vatakara" loading="lazy" onerror="this.onerror=null; this.src='https://www.gnhearing.com/-/media/partnerportal/resound/products/omnia/full-line-up/lifestyle/1800x1800/rs_omnia_minirie_hero_light-bg-1800x1800.ashx?h=1800&w=1800&la=en-IN&hash=CEFC9395384C9251626C243053A064B2';">
+                    <svg viewBox="0 0 220 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M32 52 Q44 32 56 52" stroke="#D97706" stroke-width="3.5" stroke-linecap="round" fill="none" />
+                        <path d="M36 58 Q44 44 52 58" stroke="#0077B6" stroke-width="3.5" stroke-linecap="round" fill="none" />
+                        <text x="134" y="54" font-family="Outfit, sans-serif" font-size="21" font-weight="800" fill="#0A2540" text-anchor="middle" letter-spacing="0.8">GN ReSound</text>
+                    </svg>
                 </div>
                 <span class="home-brand-badge">M&amp;RIE In-Ear Mic</span>
                 <h4>GN ReSound</h4>
@@ -1592,7 +1827,10 @@
         <div class="home-brand-card">
             <div>
                 <div class="home-brand-thumb">
-                    <img src="assets/images/Rexton.png" alt="Rexton Hearing Aids Vatakara" loading="lazy" onerror="this.onerror=null; this.src='Rexton.png';">
+                    <svg viewBox="0 0 220 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <polygon points="44,30 58,48 44,66 30,48" fill="#0077B6" opacity="0.2" stroke="#0077B6" stroke-width="3" />
+                        <text x="132" y="54" font-family="Outfit, sans-serif" font-size="24" font-weight="800" fill="#0A2540" text-anchor="middle" letter-spacing="1.5">REXTON</text>
+                    </svg>
                 </div>
                 <span class="home-brand-badge">Rugged BiCore</span>
                 <h4>Rexton</h4>
@@ -1603,7 +1841,7 @@
     </div>
 </section>
 
-<!-- BILINGUAL SELF-ASSESSMENT QUIZ HUB -->
+<!-- 9. BILINGUAL SELF-ASSESSMENT QUIZ HUB -->
 <section class="section-wrap" id="assessment">
     <div class="quiz-container">
         <div>
@@ -1672,10 +1910,10 @@
     </div>
 </section>
 
-<!-- COMPACT FLOATING CORNER STACK (CHRISTMAS SNOW-GLOBE + WHATSAPP) -->
+<!-- 10A. COMPACT FLOATING CORNER STACK (CHRISTMAS SNOW-GLOBE + WHATSAPP) -->
 <div class="floating-stack">
     <button type="button" class="xmas-globe-btn" onclick="openXmasModal()" title="Season's Greetings 2026–2027">
-        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 30px; height: 30px;">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 28px; height: 28px;">
             <polygon points="32,6 34,11 39.5,11.5 35.5,15 36.5,20.5 32,17.5 27.5,20.5 28.5,15 24.5,11.5 30,11" fill="#FACC15" />
             <path d="M32 16 L18 32 H46 Z" fill="#10B981" />
             <path d="M32 26 L14 44 H50 Z" fill="#059669" />
@@ -1687,7 +1925,7 @@
         </svg>
     </button>
 
-    <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20an%20appointment." class="wa-float" target="_blank" title="Chat on WhatsApp">
+    <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!%20I%20would%20like%20to%20book%20an%20appointment." class="wa-float" target="_blank" rel="noopener" title="Chat on WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
 </div>
@@ -1713,7 +1951,7 @@
     </div>
 </div>
 
-<!-- MULTI-PAGE FOOTER -->
+<!-- 10B. MULTI-PAGE FOOTER -->
 <footer>
     <div class="footer-grid">
         <div class="footer-col">
@@ -1721,10 +1959,10 @@
             <p>15+ years of trusted care in diagnostic audiology, digital hearing device dispensing, and personalized pediatric &amp; adult speech rehabilitation—now also available inside Ceeyam Hospital, Vatakara.</p>
             
             <div class="social-connector-row">
-                <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!" class="social-btn" target="_blank" title="Connect on WhatsApp">
+                <a href="https://wa.me/918921015858?text=Hello%20Life%20Audiology!" class="social-btn" target="_blank" rel="noopener" title="Connect on WhatsApp">
                     <i class="fab fa-whatsapp"></i>
                 </a>
-                <a href="https://www.instagram.com/lifeaudiology/" class="social-btn" target="_blank" title="Follow on Instagram">
+                <a href="https://www.instagram.com/lifeaudiology/" class="social-btn" target="_blank" rel="noopener" title="Follow on Instagram">
                     <i class="fab fa-instagram"></i>
                 </a>
             </div>
@@ -1774,7 +2012,8 @@
         const scrollTop = window.scrollY;
         const docHeight = document.documentElement.scrollHeight - window.innerHeight;
         const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-        document.getElementById('scrollProgress').style.width = pct + '%';
+        const bar = document.getElementById('scrollProgress');
+        if (bar) bar.style.width = pct + '%';
     });
 
     // Mobile Navigation Drawer
@@ -1789,15 +2028,15 @@
         });
     }
 
-    // Automatic Hero Carousel (No Manual Arrows or Video Toggle)
+    // Automatic 3-Slide Hero Carousel
     const heroSlides = document.querySelectorAll('.hero-slide');
     const progressPills = document.querySelectorAll('.progress-pill');
     let activeSlide = 0;
 
     function rotateHeroSlides() {
+        if (!heroSlides.length) return;
         heroSlides[activeSlide].classList.remove('active');
         progressPills[activeSlide].classList.remove('active');
-        // Force reflow to restart progress fill animation cleanly
         void progressPills[activeSlide].offsetWidth;
 
         activeSlide = (activeSlide + 1) % heroSlides.length;
@@ -1805,6 +2044,62 @@
         progressPills[activeSlide].classList.add('active');
     }
     setInterval(rotateHeroSlides, 5500);
+
+    // Subtle Ambient Hero Snowfall (Non-Blocking & Mobile Safe)
+    (function initHeroSnow() {
+        const canvas = document.getElementById('heroSnowCanvas');
+        const heroSection = document.getElementById('heroCarousel');
+        if (!canvas || !heroSection) return;
+
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+        let flakes = [];
+        const flakeCount = window.innerWidth < 640 ? 26 : 52;
+
+        function resizeHeroSnow() {
+            canvas.width = heroSection.offsetWidth;
+            canvas.height = heroSection.offsetHeight;
+        }
+        resizeHeroSnow();
+        window.addEventListener('resize', resizeHeroSnow);
+
+        for (let i = 0; i < flakeCount; i++) {
+            flakes.push({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                r: Math.random() * 2.4 + 1,
+                speedY: Math.random() * 0.85 + 0.35,
+                swayAmp: Math.random() * 0.6 + 0.2,
+                swayOffset: Math.random() * Math.PI * 2,
+                opacity: Math.random() * 0.55 + 0.25
+            });
+        }
+
+        let frame = 0;
+        function drawHeroSnow() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            frame += 0.015;
+
+            for (const f of flakes) {
+                ctx.beginPath();
+                ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 255, 255, ${f.opacity})`;
+                ctx.fill();
+
+                f.y += f.speedY;
+                f.x += Math.sin(frame + f.swayOffset) * f.swayAmp;
+
+                if (f.y > canvas.height + 5) {
+                    f.y = -5;
+                    f.x = Math.random() * canvas.width;
+                }
+                if (f.x > canvas.width + 5) f.x = -5;
+                if (f.x < -5) f.x = canvas.width + 5;
+            }
+            requestAnimationFrame(drawHeroSnow);
+        }
+        drawHeroSnow();
+    })();
 
     // Bilingual Self-Evaluation Quiz Engine
     let selectedTestEn = "";
@@ -1892,7 +2187,7 @@
         snowActive = false;
     }
 
-    // Original 3D Receiver-In-Canal (RIC) Hearing Aid Viewer (Three.js)
+    // Original 3D Receiver-In-Canal (RIC) Hearing Aid Viewer (With Graceful Fallback)
     let isExploded = false;
     let autoRotateEnabled = true;
     let ricParts = {};
@@ -1919,220 +2214,145 @@
         }
     }
 
-    (function init3DHearingAid() {
+    function init3DHearingAid() {
         const container = document.getElementById('ricCanvasContainer');
-        if (!container || typeof THREE === 'undefined') return;
+        const fallbackBox = document.getElementById('ricFallbackBox');
+        if (!container) return;
 
-        const scene = new THREE.Scene();
-        const camera = new THREE.PerspectiveCamera(38, container.clientWidth / container.clientHeight, 0.1, 100);
-        camera.position.set(0, 0.3, 6.2);
+        try {
+            if (typeof THREE === 'undefined') {
+                if (fallbackBox) fallbackBox.style.display = 'flex';
+                return;
+            }
 
-        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-        renderer.setSize(container.clientWidth, container.clientHeight);
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-        container.appendChild(renderer.domElement);
+            const scene = new THREE.Scene();
+            const camera = new THREE.PerspectiveCamera(38, container.clientWidth / container.clientHeight, 0.1, 100);
+            camera.position.set(0, 0.3, 6.2);
 
-        const controls = new THREE.OrbitControls(camera, renderer.domElement);
-        controls.enableDamping = true;
-        controls.dampingFactor = 0.06;
-        controls.enableZoom = false;
-
-        // Lighting
-        const ambientLight = new THREE.AmbientLight(0xffffff, 0.85);
-        scene.add(ambientLight);
-
-        const keyLight = new THREE.DirectionalLight(0xffffff, 1.35);
-        keyLight.position.set(4, 6, 5);
-        scene.add(keyLight);
-
-        const rimLight = new THREE.PointLight(0x00d4b2, 1.8, 12);
-        rimLight.position.set(-4, 2, -3);
-        scene.add(rimLight);
-
-        // Master Hearing Aid Group
-        const aidGroup = new THREE.Group();
-        scene.add(aidGroup);
-
-        // Materials
-        const shellMat = new THREE.MeshStandardMaterial({
-            color: 0xe2e8f0,
-            metalness: 0.35,
-            roughness: 0.22
-        });
-        const spineMat = new THREE.MeshStandardMaterial({
-            color: 0x0a2540,
-            metalness: 0.65,
-            roughness: 0.25
-        });
-        const chipMat = new THREE.MeshStandardMaterial({
-            color: 0x00d4b2,
-            emissive: 0x005a4b,
-            metalness: 0.5,
-            roughness: 0.3
-        });
-        const wireMat = new THREE.MeshStandardMaterial({
-            color: 0x38bdf8,
-            transparent: true,
-            opacity: 0.78,
-            roughness: 0.15
-        });
-        const domeMat = new THREE.MeshStandardMaterial({
-            color: 0x94a3b8,
-            transparent: true,
-            opacity: 0.88,
-            roughness: 0.45
-        });
-
-        // 1. Curved BTE / RIC Main Body Shell
-        const bodyCurve = new THREE.CatmullRomCurve3([
-            new THREE.Vector3(0.45, 1.05, 0),
-            new THREE.Vector3(0.75, 0.35, 0),
-            new THREE.Vector3(0.72, -0.45, 0),
-            new THREE.Vector3(0.35, -1.05, 0)
-        ]);
-        const shellGeo = new THREE.TubeGeometry(bodyCurve, 40, 0.34, 20, false);
-        const shellMesh = new THREE.Mesh(shellGeo, shellMat);
-
-        // Rounded Top & Bottom Caps for Shell
-        const capGeo = new THREE.SphereGeometry(0.34, 20, 20);
-        const topCap = new THREE.Mesh(capGeo, shellMat);
-        topCap.position.set(0.45, 1.05, 0);
-        const botCap = new THREE.Mesh(capGeo, shellMat);
-        botCap.position.set(0.35, -1.05, 0);
-
-        const shellGroup = new THREE.Group();
-        shellGroup.add(shellMesh, topCap, botCap);
-        aidGroup.add(shellGroup);
-
-        // 2. Spine Control & Dual Microphones
-        const spineGeo = new THREE.BoxGeometry(0.14, 1.15, 0.26);
-        const spineMesh = new THREE.Mesh(spineGeo, spineMat);
-        spineMesh.position.set(0.95, 0.05, 0);
-        spineMesh.rotation.z = -0.08;
-        aidGroup.add(spineMesh);
-
-        // 3. Internal Neural DSP Processor Core
-        const chipGeo = new THREE.BoxGeometry(0.28, 0.55, 0.24);
-        const chipMesh = new THREE.Mesh(chipGeo, chipMat);
-        chipMesh.position.set(0.55, 0.05, 0);
-        aidGroup.add(chipMesh);
-
-        // 4. Thin Receiver Acoustic Wire
-        const wireCurve = new THREE.CatmullRomCurve3([
-            new THREE.Vector3(0.35, 1.25, 0),
-            new THREE.Vector3(-0.25, 1.38, 0.05),
-            new THREE.Vector3(-0.85, 0.75, 0.15),
-            new THREE.Vector3(-1.05, -0.15, 0.22)
-        ]);
-        const wireGeo = new THREE.TubeGeometry(wireCurve, 36, 0.045, 12, false);
-        const wireMesh = new THREE.Mesh(wireGeo, wireMat);
-        aidGroup.add(wireMesh);
-
-        // 5. Silicone Ear Canal Receiver & Double-Flange Dome
-        const domeGroup = new THREE.Group();
-        const receiverTip = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.13, 0.32, 18), spineMat);
-        receiverTip.rotation.z = 0.55;
-        const flangeOuter = new THREE.Mesh(new THREE.SphereGeometry(0.27, 22, 18), domeMat);
-        flangeOuter.scale.set(1.15, 0.85, 1.15);
-        flangeOuter.position.set(-0.1, -0.06, 0);
-        domeGroup.add(receiverTip, flangeOuter);
-        domeGroup.position.set(-1.12, -0.25, 0.24);
-        aidGroup.add(domeGroup);
-
-        ricParts = { shellGroup, spineMesh, chipMesh, wireMesh, domeGroup };
-
-        // Responsive Resize
-        window.addEventListener('resize', () => {
-            if (!container) return;
-            camera.aspect = container.clientWidth / container.clientHeight;
-            camera.updateProjectionMatrix();
+            const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
             renderer.setSize(container.clientWidth, container.clientHeight);
-        });
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+            container.appendChild(renderer.domElement);
 
-        // Animation Loop
-        let clock = new THREE.Clock();
-        function animate() {
-            requestAnimationFrame(animate);
-            const t = clock.getElapsedTime();
-
-            if (autoRotateEnabled) {
-                aidGroup.rotation.y += 0.008;
+            const controls = (typeof THREE.OrbitControls !== 'undefined')
+                ? new THREE.OrbitControls(camera, renderer.domElement)
+                : null;
+            if (controls) {
+                controls.enableDamping = true;
+                controls.dampingFactor = 0.06;
+                controls.enableZoom = false;
             }
-            aidGroup.position.y = Math.sin(t * 1.8) * 0.08;
 
-            // Smooth Explosion Interpolation
-            const targetShellX = isExploded ? 0.55 : 0;
-            const targetSpineX = isExploded ? 1.55 : 0.95;
-            const targetChipX = isExploded ? 0.05 : 0.55;
-            const targetWireY = isExploded ? 0.38 : 0;
-            const targetDomeX = isExploded ? -1.65 : -1.12;
+            // Lighting
+            scene.add(new THREE.AmbientLight(0xffffff, 0.85));
+            const keyLight = new THREE.DirectionalLight(0xffffff, 1.35);
+            keyLight.position.set(4, 6, 5);
+            scene.add(keyLight);
 
-            ricParts.shellGroup.position.x += (targetShellX - ricParts.shellGroup.position.x) * 0.08;
-            ricParts.spineMesh.position.x += (targetSpineX - ricParts.spineMesh.position.x) * 0.08;
-            ricParts.chipMesh.position.x += (targetChipX - ricParts.chipMesh.position.x) * 0.08;
-            ricParts.wireMesh.position.y += (targetWireY - ricParts.wireMesh.position.y) * 0.08;
-            ricParts.domeGroup.position.x += (targetDomeX - ricParts.domeGroup.position.x) * 0.08;
+            const rimLight = new THREE.PointLight(0x00d4b2, 1.8, 12);
+            rimLight.position.set(-4, 2, -3);
+            scene.add(rimLight);
 
-            controls.update();
-            renderer.render(scene, camera);
-        }
-        animate();
-    })();
+            const aidGroup = new THREE.Group();
+            scene.add(aidGroup);
 
-    // --- SUBTLE AMBIENT HERO SNOWFALL (NON-BLOCKING & MOBILE SAFE) ---
-(function initHeroSnow() {
-    const canvas = document.getElementById('heroSnowCanvas');
-    const heroSection = document.getElementById('heroCarousel');
-    if (!canvas || !heroSection) return;
+            const shellMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, metalness: 0.35, roughness: 0.22 });
+            const spineMat = new THREE.MeshStandardMaterial({ color: 0x0a2540, metalness: 0.65, roughness: 0.25 });
+            const chipMat = new THREE.MeshStandardMaterial({ color: 0x00d4b2, emissive: 0x005a4b, metalness: 0.5, roughness: 0.3 });
+            const wireMat = new THREE.MeshStandardMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.78, roughness: 0.15 });
+            const domeMat = new THREE.MeshStandardMaterial({ color: 0x94a3b8, transparent: true, opacity: 0.88, roughness: 0.45 });
 
-    const ctx = canvas.getContext('2d');
-    let flakes = [];
-    const flakeCount = window.innerWidth < 640 ? 28 : 55; // Lighter count on mobile
+            // 1. Curved RIC Main Body Shell
+            const bodyCurve = new THREE.CatmullRomCurve3([
+                new THREE.Vector3(0.45, 1.05, 0),
+                new THREE.Vector3(0.75, 0.35, 0),
+                new THREE.Vector3(0.72, -0.45, 0),
+                new THREE.Vector3(0.35, -1.05, 0)
+            ]);
+            const shellMesh = new THREE.Mesh(new THREE.TubeGeometry(bodyCurve, 40, 0.34, 20, false), shellMat);
+            const capGeo = new THREE.SphereGeometry(0.34, 20, 20);
+            const topCap = new THREE.Mesh(capGeo, shellMat);
+            topCap.position.set(0.45, 1.05, 0);
+            const botCap = new THREE.Mesh(capGeo, shellMat);
+            botCap.position.set(0.35, -1.05, 0);
 
-    function resizeHeroSnow() {
-        canvas.width = heroSection.offsetWidth;
-        canvas.height = heroSection.offsetHeight;
-    }
-    resizeHeroSnow();
-    window.addEventListener('resize', resizeHeroSnow);
+            const shellGroup = new THREE.Group();
+            shellGroup.add(shellMesh, topCap, botCap);
+            aidGroup.add(shellGroup);
 
-    for (let i = 0; i < flakeCount; i++) {
-        flakes.push({
-            x: Math.random() * canvas.width,
-            y: Math.random() * canvas.height,
-            r: Math.random() * 2.4 + 1,
-            speedY: Math.random() * 0.85 + 0.35,
-            swayAmp: Math.random() * 0.6 + 0.2,
-            swayOffset: Math.random() * Math.PI * 2,
-            opacity: Math.random() * 0.55 + 0.25
-        });
-    }
+            // 2. Spine Control & Dual Microphones
+            const spineMesh = new THREE.Mesh(new THREE.BoxGeometry(0.14, 1.15, 0.26), spineMat);
+            spineMesh.position.set(0.95, 0.05, 0);
+            spineMesh.rotation.z = -0.08;
+            aidGroup.add(spineMesh);
 
-    let frame = 0;
-    function drawHeroSnow() {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        frame += 0.015;
+            // 3. Internal Neural DSP Processor Core
+            const chipMesh = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.55, 0.24), chipMat);
+            chipMesh.position.set(0.55, 0.05, 0);
+            aidGroup.add(chipMesh);
 
-        for (const f of flakes) {
-            ctx.beginPath();
-            ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-            ctx.fillStyle = `rgba(255, 255, 255, ${f.opacity})`;
-            ctx.fill();
+            // 4. Thin Receiver Acoustic Wire
+            const wireCurve = new THREE.CatmullRomCurve3([
+                new THREE.Vector3(0.35, 1.25, 0),
+                new THREE.Vector3(-0.25, 1.38, 0.05),
+                new THREE.Vector3(-0.85, 0.75, 0.15),
+                new THREE.Vector3(-1.05, -0.15, 0.22)
+            ]);
+            const wireMesh = new THREE.Mesh(new THREE.TubeGeometry(wireCurve, 36, 0.045, 12, false), wireMat);
+            aidGroup.add(wireMesh);
 
-            f.y += f.speedY;
-            f.x += Math.sin(frame + f.swayOffset) * f.swayAmp;
+            // 5. Silicone Ear Canal Receiver & Double-Flange Dome
+            const domeGroup = new THREE.Group();
+            const receiverTip = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.13, 0.32, 18), spineMat);
+            receiverTip.rotation.z = 0.55;
+            const flangeOuter = new THREE.Mesh(new THREE.SphereGeometry(0.27, 22, 18), domeMat);
+            flangeOuter.scale.set(1.15, 0.85, 1.15);
+            flangeOuter.position.set(-0.1, -0.06, 0);
+            domeGroup.add(receiverTip, flangeOuter);
+            domeGroup.position.set(-1.12, -0.25, 0.24);
+            aidGroup.add(domeGroup);
 
-            if (f.y > canvas.height + 5) {
-                f.y = -5;
-                f.x = Math.random() * canvas.width;
+            ricParts = { shellGroup, spineMesh, chipMesh, wireMesh, domeGroup };
+
+            window.addEventListener('resize', () => {
+                if (!container) return;
+                camera.aspect = container.clientWidth / container.clientHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(container.clientWidth, container.clientHeight);
+            });
+
+            const clock = new THREE.Clock();
+            function animate() {
+                requestAnimationFrame(animate);
+                const t = clock.getElapsedTime();
+
+                if (autoRotateEnabled) {
+                    aidGroup.rotation.y += 0.008;
+                }
+                aidGroup.position.y = Math.sin(t * 1.8) * 0.08;
+
+                const targetShellX = isExploded ? 0.55 : 0;
+                const targetSpineX = isExploded ? 1.55 : 0.95;
+                const targetChipX = isExploded ? 0.05 : 0.55;
+                const targetWireY = isExploded ? 0.38 : 0;
+                const targetDomeX = isExploded ? -1.65 : -1.12;
+
+                ricParts.shellGroup.position.x += (targetShellX - ricParts.shellGroup.position.x) * 0.08;
+                ricParts.spineMesh.position.x += (targetSpineX - ricParts.spineMesh.position.x) * 0.08;
+                ricParts.chipMesh.position.x += (targetChipX - ricParts.chipMesh.position.x) * 0.08;
+                ricParts.wireMesh.position.y += (targetWireY - ricParts.wireMesh.position.y) * 0.08;
+                ricParts.domeGroup.position.x += (targetDomeX - ricParts.domeGroup.position.x) * 0.08;
+
+                if (controls) controls.update();
+                renderer.render(scene, camera);
             }
-            if (f.x > canvas.width + 5) f.x = -5;
-            if (f.x < -5) f.x = canvas.width + 5;
+            animate();
+        } catch (err) {
+            if (fallbackBox) fallbackBox.style.display = 'flex';
         }
-        requestAnimationFrame(drawHeroSnow);
     }
-    drawHeroSnow();
-})();
+
+    window.addEventListener('load', init3DHearingAid);
 </script>
 
 </body>
